@@ -12390,7 +12390,10 @@ O agente acompanha o prazo do contrato.|The agent tracks the contract deadline.
 João S. · Obras|João S. · Construction
 Chamados|Tickets
 Obras|Construction
-↺ abertura|↺ intro`.split("\n").map(x=>x.split("|"));
+↺ abertura|↺ intro
+Abre o pedido e acompanha até resolver|Opens a request and follows it until solved
+O dinheiro da empresa em ordem|Company money in order
+Prazo|Deadline`.split("\n").map(x=>x.split("|"));
 const EN=new Map(L), PT=new Map();L.forEach(([p,e])=>{if(!PT.has(e)&&!/^Phase \d · [bEO]/.test(p))PT.set(e,p)});
 const CAPA=[["Simplificamos processos. Potencializamos resultados.","We simplify processes. We boost results."],["Iniciar","Start"]];
 const ingles=()=>document.documentElement.lang.toLowerCase().startsWith("en");
@@ -12403,7 +12406,7 @@ function capa(){const f=document.querySelector("#ab iframe"),d=f&&f.contentDocum
 new MutationObserver(ms=>{for(const m of ms){if(m.type==="characterData")no(m.target);else m.addedNodes.forEach(arvore)}}).observe(document.body,{subtree:true,childList:true,characterData:true});
 new MutationObserver(()=>{arvore(document.body);capa()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 const f=document.querySelector("#ab iframe");if(f)f.addEventListener("load",capa);
-arvore(document.body);capa();setTimeout(capa,800);
+arvore(document.body);capa();setInterval(capa,400);
 })();</script>
 </body>
 </html>
