@@ -12414,5 +12414,13 @@ html body section#sbc h1{color:#2f2c2b!important;-webkit-text-fill-color:#2f2c2b
 html body section#sbc h1 .grad{background-image:linear-gradient(90deg,#6f6963,#8d8680)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
 html body section#sbc .eyebrow{color:#6f6963!important;-webkit-text-fill-color:#6f6963!important}
 </style>
+<style id="sem-tremor">/* telas de toque: pagina travada e sem efeitos repetindo */
+@media (pointer:coarse){
+ html,body{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;overflow:hidden!important;overscroll-behavior:none!important}
+ body{touch-action:manipulation}
+ *,*::before,*::after{animation-iteration-count:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+ .m54{touch-action:none}
+}
+</style>
 </body>
 </html>
