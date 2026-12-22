@@ -12032,7 +12032,7 @@ const G=[["Pessoas",2,'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-4 3-6 6-6
 ["Operações",4,'<path d="M3 4h2l2.500 11h10l2-8H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>'],
 ["Governança",6,'<path d="M12 3l8 3v5c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10V6Z"/>']];
 function monta(){const ms=[...box.children].filter(e=>e.classList.contains("bx-m"));if(ms.length<12)return false;
- ms.forEach(e=>{const b=e.querySelector("b"),d=b&&M[b.textContent.trim()];if(!d)return;e.style.gridColumn=d[0];e.style.gridRow=d[1];
+ ms.forEach(e=>{const b=e.querySelector("b"),k=b&&(b.dataset.pt||b.textContent).trim(),d=k&&M[({"Tickets":"Chamados","HR":"RH","My Corner":"Meu Cantinho","Team chat":"Chat da equipe","Finance":"Financeiro","Purchasing":"Compras","Asset control":"Controladoria","Bookings":"Reservas","Documents":"Documentos","Health & Safety":"SESMT e SSMA","Users and access":"Cadastro e acessos","Indicators":"Indicadores"})[k]||k];if(!d)return;e.style.gridColumn=d[0];e.style.gridRow=d[1];
   let s=e.querySelector("small");if(!s){s=document.createElement("small");s.style.display="block";b.after(s)}s.textContent=d[2]});
  box.insertAdjacentHTML("beforeend",'<div class="g7 g7-t">Módulos do BitCorp</div>'+G.map(g=>'<div class="g7 g7-g" style="grid-row:'+g[1]+' / span 2"><span><svg viewBox="0 0 24 24">'+g[2]+"</svg></span>"+g[0]+"</div>").join("")+[4,6].map(r=>'<div class="g7 g7-l" style="grid-row:'+r+'"></div>').join(""));return true}
 if(!monta())addEventListener("load",monta);
