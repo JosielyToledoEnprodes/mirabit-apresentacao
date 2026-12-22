@@ -12349,5 +12349,61 @@ new MutationObserver(l=>{if(!en())return;l.forEach(m=>{if(m.type==="characterDat
 new MutationObserver(()=>en()?passa(document.body):volta()).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 if(en())passa(document.body);
 })();</script>
+<style id="en157-css">
+html[lang^="en" i] #sbo .h9 .abas button:nth-child(1)::after{content:"Each light point goes through the stages"!important}
+html[lang^="en" i] #sbo .h9 .abas button:nth-child(2)::after{content:"Inspections, installations and upgrades"!important}
+html[lang^="en" i] #sbo .h9 .abas button:nth-child(3)::after{content:"Queue, deadline and field team"!important}
+html[lang^="en" i] #sbo .h9 .abas button:nth-child(4)::after{content:"Actual versus planned, phase by phase"!important}
+html[lang^="en" i] #sbo .h9 .abas button:nth-child(5)::after{content:"Monitoring center and contract"!important}
+html[lang^="en" i] #sbo .h9 .abas button:nth-child(6)::after{content:"Scheduling and deadlines on autopilot"!important}
+html[lang^="en" i] #bc-mods > .g7-t::after{content:"Click a module to see it ›"!important}
+</style>
+<script>(function(){
+const L=`clique para abrir|click to open
+O escritório inteiro|The whole office
+num sistema só.|in one system.
+BitOps · operação e gestão|BitOps · operations and management
+BitOps · operação e gestão · agentes de IA dentro|BitOps · operations and management · AI agents inside
+Do campo ao|From the field to
+painel de gestão.|the management panel.
+Do campo ao painel de gestão.|From the field to the management panel.
+bitops · central de monitoramento|bitops · monitoring center
+Inspeções, instalações e modernizações|Inspections, installations and upgrades
+A visão macro de todo o contrato|The big picture of the whole contract
+Gestão geral do contrato|Contract overview
+Fase 1 · básico|Phase 1 · basic design
+Phase 1 · básico|Phase 1 · basic design
+Gestão de projetos|Project management
+Agentes de IA dentro do BitOps|AI agents inside BitOps
+Abrem chamados, montam a programação das equipes e acompanham os prazos do contrato.|They open tickets, schedule the teams and track contract deadlines.
+Ver os agentes trabalhando →|See the agents working →
+Fase 1 · Entrega de materiais|Phase 1 · Material delivery
+Phase 1 · Entrega de materiais|Phase 1 · Material delivery
+Fase 2 · Obra em campo|Phase 2 · Field work
+Phase 2 · Obra em campo|Phase 2 · Field work
+Regiões|Regions
+O cidadão avisa que um poste apagou.|A resident reports a street light is out.
+O agente abre o chamado com o local.|The agent opens the ticket with the location.
+🚚 Equipe B a caminho · incluída na rota de hoje|🚚 Team B on the way · added to today's route
+O agente escolhe a equipe mais perto.|The agent picks the nearest team.
+O agente acompanha o prazo do contrato.|The agent tracks the contract deadline.
+João S. · Obras|João S. · Construction
+Chamados|Tickets
+Obras|Construction
+↺ abertura|↺ intro`.split("\n").map(x=>x.split("|"));
+const EN=new Map(L), PT=new Map();L.forEach(([p,e])=>{if(!PT.has(e)&&!/^Phase \d · [bEO]/.test(p))PT.set(e,p)});
+const CAPA=[["Simplificamos processos. Potencializamos resultados.","We simplify processes. We boost results."],["Iniciar","Start"]];
+const ingles=()=>document.documentElement.lang.toLowerCase().startsWith("en");
+const feito=new WeakMap();
+function no(n){const p=n.parentElement;if(!p||/^(SCRIPT|STYLE)$/.test(p.tagName))return;const v=n.nodeValue,k=v.trim();if(!k)return;
+ if(ingles()){const t=EN.get(k);if(t!==undefined&&t!==k){feito.set(n,{pt:v,en:v.replace(k,()=>t)});n.nodeValue=feito.get(n).en}}
+ else{const f=feito.get(n);if(f&&v===f.en){feito.delete(n);n.nodeValue=f.pt.replace("Phase ","Fase ")}}}
+function arvore(r){if(r.nodeType===3)return no(r);if(r.nodeType!==1)return;const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))no(n)}
+function capa(){const f=document.querySelector("#ab iframe"),d=f&&f.contentDocument;if(!d||!d.body)return;const w=d.createTreeWalker(d.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const k=n.nodeValue.trim();for(const[p,e]of CAPA){if(ingles()&&k===p)n.nodeValue=e;else if(!ingles()&&k===e)n.nodeValue=p}}}
+new MutationObserver(ms=>{for(const m of ms){if(m.type==="characterData")no(m.target);else m.addedNodes.forEach(arvore)}}).observe(document.body,{subtree:true,childList:true,characterData:true});
+new MutationObserver(()=>{arvore(document.body);capa()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+const f=document.querySelector("#ab iframe");if(f)f.addEventListener("load",capa);
+arvore(document.body);capa();setTimeout(capa,800);
+})();</script>
 </body>
 </html>
