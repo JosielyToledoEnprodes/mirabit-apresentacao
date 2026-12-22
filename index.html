@@ -12501,5 +12501,14 @@ html[data-tema="escuro"] body section#sbo#sbo .h9 .m54.m54 .m54-c{color:#1c1a19!
 html[data-tema="escuro"] body section#sbo#sbo .h9 .m54.m54.noite .m54-n{color:#f1eee9!important;-webkit-text-fill-color:#f1eee9!important}
 html[data-tema="escuro"] body section#sbo#sbo .h9 .passos.passos button i,html[data-tema="escuro"] body section#sbo#sbo .h9 .passos.passos button b,html[data-tema="escuro"] body section#sbo#sbo .h9 .passos.passos button>span:first-child{color:#1c1a19!important;-webkit-text-fill-color:#1c1a19!important}
 </style>
+<script id="icones-operacoes">(function(){
+/* sem carrinho em Operacoes, em qualquer idioma: engrenagem no grupo, sacola em Compras */
+const G='<circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="6.8"/><path d="M12 2v3.2M12 18.8V22M2 12h3.2M18.8 12H22M4.9 4.9l2.3 2.3M16.8 16.8l2.3 2.3M4.9 19.1l2.3-2.3M16.8 7.2l2.3-2.3"/>';
+const S='<path d="M5 8h14l-1 12.5H6L5 8z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/>';
+function poe(el,d){const s=el&&el.querySelector("svg");if(s&&!s.dataset.ico){s.dataset.ico="1";s.setAttribute("viewBox","0 0 24 24");s.innerHTML=d}}
+function troca(){document.querySelectorAll("#sbc .g7-g").forEach(e=>{if(/^(Opera\u00e7\u00f5es|Operations)$/.test(e.textContent.trim()))poe(e,G)});
+ document.querySelectorAll("#sbc #bc-mods .bx-m").forEach(e=>{if(/^\s*(Compras|Purchasing)/.test(e.textContent))poe(e,S)})}
+troca();setInterval(troca,700);
+})();</script>
 </body>
 </html>
