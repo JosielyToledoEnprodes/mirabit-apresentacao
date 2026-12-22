@@ -12439,5 +12439,36 @@ html body:has(#sbc.atual,#sbo.atual) footer.rodape #pontos button *{color:#3f3b3
 html body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pontos),
 html body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pontos) *{color:#3f3b37!important;-webkit-text-fill-color:#3f3b37!important}
 </style>
+<style id="passar-pagina">
+.pp-s{position:fixed;top:50%;transform:translateY(-50%);z-index:2147482000;width:44px;height:64px;border:0;border-radius:14px;background:#2f2c2bcc;color:#fff;font:700 30px/1 Figtree,"Segoe UI",sans-serif;cursor:pointer;box-shadow:0 6px 18px #0005;padding:0 0 4px}
+.pp-e{left:8px}.pp-d{right:8px}.pp-s[hidden],.pp-h[hidden]{display:none!important}
+.pp-h{position:fixed;left:50%;bottom:44px;transform:translateX(-50%);z-index:2147482000;white-space:nowrap;border-radius:99px;background:#2f2c2be6;color:#fff;font:700 13px Figtree,"Segoe UI",sans-serif;padding:8px 16px;pointer-events:none;transition:opacity .6s}
+.pp-h.some{opacity:0}
+@media (pointer:coarse){.pp-s{width:36px;height:56px;opacity:.85}}
+/* a cor da pagina clara continua pela tela toda */
+html body:has(#sbc.atual,#sbo.atual),html body:has(#sbc.atual,#sbo.atual) .palco{background:#f1eee9!important}
+html body:has(#sbc.atual,#sbo.atual)::before,html body:has(#sbc.atual,#sbo.atual)::after,html body:has(#sbc.atual,#sbo.atual) .palco::before,html body:has(#sbc.atual,#sbo.atual) .palco::after{display:none!important}
+</style>
+<script>(function(){
+const pontos=()=>[...document.querySelectorAll("#pontos button")];
+const atual=()=>Math.max(0,pontos().findIndex(b=>b.classList.contains("on")));
+const capa=()=>{const a=document.getElementById("ab");return a&&!a.hidden&&a.getClientRects().length&&getComputedStyle(a).visibility!=="hidden"&&+getComputedStyle(a).opacity>.1};
+const janela=()=>[...document.querySelectorAll(".m132,.r7,.p52,.g8,.e135")].some(e=>!e.hidden&&e.getClientRects().length);
+function mudar(d){const p=pontos(),i=atual()+d;if(capa()||i<0||i>=p.length)return;p[i].click();dica.classList.add("some");setTimeout(pinta,60)}
+const cria=(cls,txt,d)=>{const b=document.createElement("button");b.type="button";b.className="pp-s "+cls;b.textContent=txt;b.onclick=e=>{e.stopPropagation();mudar(d)};document.body.appendChild(b);return b};
+const esq=cria("pp-e","‹",-1),dir=cria("pp-d","›",1);
+const dica=document.createElement("div");dica.className="pp-h";document.body.appendChild(dica);
+let visto=0;
+function pinta(){const en=document.documentElement.lang.toLowerCase().startsWith("en"),fora=capa()||janela(),i=atual(),n=pontos().length;
+ esq.hidden=fora||i<=0;dir.hidden=fora||i>=n-1;esq.setAttribute("aria-label",en?"Previous page":"Página anterior");dir.setAttribute("aria-label",en?"Next page":"Próxima página");
+ const toque=matchMedia("(pointer:coarse)").matches;
+ dica.textContent=toque?(en?"← Swipe to change page →":"← Arraste para mudar de página →"):(en?"Use the arrows or the keyboard to change page":"Use as setas ou o teclado para mudar de página");
+ if(!fora&&!visto){visto=1;setTimeout(()=>dica.classList.add("some"),5000)}
+ dica.hidden=fora||!visto}
+setInterval(pinta,500);pinta();
+let x=0,y=0,vale=false;
+addEventListener("touchstart",e=>{vale=e.touches.length===1&&!e.target.closest(".m54,.m132,.r7,.p52,.g8,.e135,input,textarea,select,footer");if(vale){x=e.touches[0].clientX;y=e.touches[0].clientY}},{capture:true,passive:true});
+addEventListener("touchend",e=>{if(!vale)return;vale=false;const t=e.changedTouches[0],dx=t.clientX-x,dy=t.clientY-y;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)mudar(dx<0?1:-1)},{capture:true,passive:true});
+})();</script>
 </body>
 </html>
