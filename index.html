@@ -6163,7 +6163,7 @@ function agenda(e) {
   timers.forEach(clearTimeout); timers = [];
   if (window.historia) {
     if (historia.ativa()) historia.fecha();
-    else if (e === 4 && ["2", "3"].includes(capa.dataset.e) && (est.nasce || "revit") === "revit") return historia.abre();
+    else if (e === 4 && ["2", "3"].includes(capa.dataset.e) && (est.nasce || "revit") === "revit") {} /* sem-historia: a sequencia "Como tudo comecou" foi retirada */
   }
   etapa(e);
   const dur = (est.nasce || "revit") === "revit" && e >= 2 ? (e === 2 ? 60 : 10000) : e === 3 && (est.nasce || "revit") === "prancha" ? 0 : e === 3 && est.nasce && est.nasce !== "tracos" ? 6200 : DURACAO[e]; // V46: na prancha a história do NIT avança sozinha
