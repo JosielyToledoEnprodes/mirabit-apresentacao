@@ -12511,5 +12511,18 @@ function troca(){document.querySelectorAll("#sbc .g7-g").forEach(e=>{if(/^(Opera
 troca();setInterval(troca,700);
 })();</script>
 <style id="historia-desligada-css">.hs-toca,#capa [class^="hs-"],#capa [class*=" hs-"]{display:none!important}</style>
+<style id="botao-abertura-css">
+html body footer.rodape #placa-volta,html body #volta-ab{display:none!important}
+html body footer.rodape #ir-abertura{display:inline-flex!important;align-items:center;gap:6px;flex:0 0 auto;cursor:pointer;border:1px solid #8d868066;border-radius:99px;background:transparent;padding:7px 14px;font:700 11px Figtree,"Segoe UI",sans-serif;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;color:#3f3b37}
+html[data-tema="escuro"] body footer.rodape #ir-abertura{color:#d9d3ca!important;-webkit-text-fill-color:#d9d3ca!important}
+</style>
+<script id="botao-abertura">(function(){
+const p=document.getElementById("pontos");if(!p)return;
+const b=document.createElement("button");b.type="button";b.id="ir-abertura";
+b.onclick=e=>{e.stopPropagation();if(typeof voltaAbertura==="function")voltaAbertura()};
+p.parentNode.insertBefore(b,p);
+function nome(){const t="\u21ba "+(document.documentElement.lang.toLowerCase().startsWith("en")?"Opening":"Abertura");if(b.textContent!==t)b.textContent=t}
+nome();setInterval(nome,500);
+})();</script>
 </body>
 </html>
