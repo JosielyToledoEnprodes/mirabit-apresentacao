@@ -12427,5 +12427,15 @@ html body section#sbc .eyebrow{color:#6f6963!important;-webkit-text-fill-color:#
  html body .slide,html body .slide *,html body .slide *::before,html body .slide *::after,html body footer.rodape *{transition:none!important;animation-duration:.01s!important;animation-delay:0s!important}
 }
 </style>
+<style id="mesma-cor">/* BitCorp e BitOps com o mesmo fundo claro; rodape legivel nas duas */
+html body section#sbc.slide,html body section#sbo.slide{background:#f1eee9!important}
+html body section#sbo h1{color:#2f2c2b!important;-webkit-text-fill-color:#2f2c2b!important}
+html body section#sbo h1 .grad{background-image:linear-gradient(90deg,#6f6963,#8d8680)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html body section#sbo .eyebrow{color:#6f6963!important;-webkit-text-fill-color:#6f6963!important}
+html body:has(#sbc.atual,#sbo.atual) footer.rodape #pontos button,
+html body:has(#sbc.atual,#sbo.atual) footer.rodape #pontos button *{color:#3f3b37!important;-webkit-text-fill-color:#3f3b37!important}
+html body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pontos),
+html body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pontos) *{color:#3f3b37!important;-webkit-text-fill-color:#3f3b37!important}
+</style>
 </body>
 </html>
