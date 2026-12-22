@@ -12445,6 +12445,7 @@ html body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pont
 .pp-h{position:fixed;left:50%;bottom:44px;transform:translateX(-50%);z-index:2147482000;white-space:nowrap;border-radius:99px;background:#2f2c2be6;color:#fff;font:700 13px Figtree,"Segoe UI",sans-serif;padding:8px 16px;pointer-events:none;transition:opacity .6s}
 .pp-h.some{opacity:0}
 @media (pointer:coarse){.pp-s{width:36px;height:56px;opacity:.85}}
+@media (orientation:portrait) and (max-width:900px){html body .pp-s{top:calc(50% + 28.2vw + 44px);width:96px;height:52px}html body .pp-e{left:calc(50% - 108px)}html body .pp-d{right:calc(50% - 108px)}html body .pp-h{bottom:auto;top:calc(50% + 28.2vw + 86px)}}
 /* a cor da pagina clara continua pela tela toda */
 html body:has(#sbc.atual,#sbo.atual),html body:has(#sbc.atual,#sbo.atual) .palco{background:#f1eee9!important}
 html body:has(#sbc.atual,#sbo.atual)::before,html body:has(#sbc.atual,#sbo.atual)::after,html body:has(#sbc.atual,#sbo.atual) .palco::before,html body:has(#sbc.atual,#sbo.atual) .palco::after{display:none!important}
