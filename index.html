@@ -12471,5 +12471,27 @@ let x=0,y=0,vale=false;
 addEventListener("touchstart",e=>{vale=e.touches.length===1&&!e.target.closest(".m54,.m132,.r7,.p52,.g8,.e135,input,textarea,select,footer");if(vale){x=e.touches[0].clientX;y=e.touches[0].clientY}},{capture:true,passive:true});
 addEventListener("touchend",e=>{if(!vale)return;vale=false;const t=e.changedTouches[0],dx=t.clientX-x,dy=t.clientY-y;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)mudar(dx<0?1:-1)},{capture:true,passive:true});
 })();</script>
+<style id="tema-escuro">/* BitCorp e BitOps no modo escuro */
+html[data-tema="escuro"] body section#sbc#sbc.slide.slide.slide,html[data-tema="escuro"] body section#sbo#sbo.slide.slide.slide,html[data-tema="escuro"] body section#sbo#sbo .h9.h9.h9{background:#1a1817!important}
+html[data-tema="escuro"] body:has(#sbc.atual,#sbo.atual),html[data-tema="escuro"] body:has(#sbc.atual,#sbo.atual) .palco{background:#1a1817!important}
+html[data-tema="escuro"] body section#sbc#sbc h1,html[data-tema="escuro"] body section#sbo#sbo h1{color:#f1eee9!important;-webkit-text-fill-color:#f1eee9!important}
+html[data-tema="escuro"] body section#sbc#sbc h1 .grad,html[data-tema="escuro"] body section#sbo#sbo h1 .grad{background-image:linear-gradient(90deg,#c9c2b9,#9a938b)!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+html[data-tema="escuro"] body section#sbc#sbc .eyebrow,html[data-tema="escuro"] body section#sbo#sbo .eyebrow,html[data-tema="escuro"] body section#sbo#sbo .h9 .olho.olho{color:#b7b0a7!important;-webkit-text-fill-color:#b7b0a7!important}
+html[data-tema="escuro"] body section#sbc#sbc #bc-mods#bc-mods,html[data-tema="escuro"] body section#sbc#sbc .q9.q9{background:#24211f!important;border-color:#3d3936!important}
+html[data-tema="escuro"] body section#sbc#sbc #bc-mods#bc-mods>.bx-m.bx-m{background:#2f2c2a!important;border-color:#46423e!important}
+html[data-tema="escuro"] body section#sbc#sbc #bc-mods#bc-mods *,html[data-tema="escuro"] body section#sbc#sbc .q9.q9 .q9-t,html[data-tema="escuro"] body section#sbc#sbc .q9.q9 .q9-t *,html[data-tema="escuro"] body section#sbc#sbc .q9.q9 [class^=q7],html[data-tema="escuro"] body section#sbc#sbc .q9.q9 [class^=q7] *{color:#f1eee9!important;-webkit-text-fill-color:#f1eee9!important}
+html[data-tema="escuro"] body section#sbc#sbc .g7.g7-l.g7-l{border-color:#46423e!important}
+html[data-tema="escuro"] body section#sbc#sbc .g7 span{background:#3a3633!important}
+html[data-tema="escuro"] body section#sbc#sbc .g7 span svg,html[data-tema="escuro"] body section#sbc#sbc #bc-mods .bx-m svg{stroke:#f1eee9!important}
+html[data-tema="escuro"] body section#sbc#sbc .q9 .q7-m,html[data-tema="escuro"] body section#sbc#sbc .q9 .q9-k>*,html[data-tema="escuro"] body section#sbc#sbc .q9 [class*=q7-k]>*{background:#2f2c2a!important;border-color:#46423e!important}
+html[data-tema="escuro"] body section#sbc#sbc .q9 .q7-s,html[data-tema="escuro"] body section#sbc#sbc .q9 .e4-ch button{background:#3a3633!important;border-color:#55504b!important;color:#f1eee9!important;-webkit-text-fill-color:#f1eee9!important}
+html[data-tema="escuro"] body section#sbc#sbc .q9 .q9-t button,html[data-tema="escuro"] body section#sbc#sbc .q9 .q9-t em,html[data-tema="escuro"] body section#sbc#sbc .q9 .e4-ch button.on{background:#f1eee9!important;color:#1c1a19!important;-webkit-text-fill-color:#1c1a19!important}
+html[data-tema="escuro"] body section#sbo#sbo .h9 .painel,html[data-tema="escuro"] body section#sbo#sbo .h9 .jan{background:#24211f!important;border-color:#3d3936!important}
+html[data-tema="escuro"] body section#sbo#sbo .h9 .abas button,html[data-tema="escuro"] body section#sbo#sbo .h9 .kp>div,html[data-tema="escuro"] body section#sbo#sbo .h9 .passos button,html[data-tema="escuro"] body section#sbo#sbo .h9 .tab p,html[data-tema="escuro"] body section#sbo#sbo .h9 .it,html[data-tema="escuro"] body section#sbo#sbo .h9 .med,html[data-tema="escuro"] body section#sbo#sbo .h9 .cmd>*{background:#2f2c2a!important;border-color:#46423e!important}
+html[data-tema="escuro"] body section#sbo#sbo .h9 .abas button,html[data-tema="escuro"] body section#sbo#sbo .h9 .abas button *,html[data-tema="escuro"] body section#sbo#sbo .h9 .abas button::after,html[data-tema="escuro"] body section#sbo#sbo .h9 .painel *:not(.m54 *):not(svg *),html[data-tema="escuro"] body section#sbo#sbo .h9 .passos *{color:#f1eee9!important;-webkit-text-fill-color:#f1eee9!important}
+html[data-tema="escuro"] body section#sbo#sbo .h9 .abas button.on{background:#46423e!important;border-color:#f1eee9!important}
+html[data-tema="escuro"] body section#sbo#sbo .h9 .tab p span,html[data-tema="escuro"] body section#sbo#sbo .h9 .painel em{background:#3a3633!important}
+html[data-tema="escuro"] body:has(#sbc.atual,#sbo.atual) footer.rodape #pontos button,html[data-tema="escuro"] body:has(#sbc.atual,#sbo.atual) footer.rodape #pontos button *,html[data-tema="escuro"] body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pontos),html[data-tema="escuro"] body:has(#sbc.atual,#sbo.atual) footer.rodape>*:not(#placa-volta):not(#pontos) *{color:#d9d3ca!important;-webkit-text-fill-color:#d9d3ca!important}
+</style>
 </body>
 </html>
