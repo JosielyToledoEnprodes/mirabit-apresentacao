@@ -5654,9 +5654,42 @@ document.getElementById(&quot;rep&quot;).onclick=()=&gt;{cena.innerHTML=original
     </section>
 
     <!-- ============ 6 · PREÇOS ============ -->
-    <section class="slide oculto">
-<div class="cp" id="cp"><div class="cp-esq"><div class="cp-mods" id="cp-mods"></div><div class="cp-hex" id="cp-hex"></div></div><div class="cp-cupom" id="cp-cupom"></div></div>
-</section>
+    <section class="slide">
+      <div class="eyebrow" data-t="s6.eye"></div>
+      <h1 data-t="s6.tit"></h1>
+      <div class="cp" id="cp"><div class="cp-esq"><div class="cp-mods" id="cp-mods"></div><div class="cp-hex" id="cp-hex"></div></div><div class="cp-cupom" id="cp-cupom"></div></div>
+      <div class="precos">
+        <div class="card tab anim" style="--i:0">
+          <div class="cab"><b>Enproxy</b><span class="rot" data-t="por.mod"></span></div>
+          <table>
+            <thead><tr><th data-t="th.mod"></th><th data-t="th.imp"></th><th data-t="th.mes"></th></tr></thead>
+            <tbody>
+              <tr style="--k:0"><td>BitCorp Essencial<small data-t="ate50"></small></td><td>R$ 1.500</td><td>R$ 490</td></tr>
+              <tr style="--k:1"><td>BitCorp Profissional<small data-t="ate50"></small></td><td>R$ 3.000</td><td>R$ 890</td></tr>
+              <tr style="--k:2"><td>BitCorp Completo<small data-t="ate50"></small></td><td>R$ 4.500</td><td>R$ 1.390</td></tr>
+              <tr style="--k:3"><td>BitOps<small data-t="tx"></small></td><td data-t="pmotor8"></td><td data-t="tx.m"></td></tr>
+              <tr style="--k:4"><td>BitOps Projetos<small data-t="sy"></small></td><td data-t="pmotor3"></td><td data-t="sy.m"></td></tr>
+              <tr style="--k:5"><td><svg class="cortex cx-ic" viewBox="0 0 64 64"><use href="#cortex"/><path class="cx-traco" d="M19 27 Q23.5 20.5 28 27 M36 27 Q40.5 20.5 45 27 M26 33 Q32 39 38 33"/></svg> Cortex · nosso robô<small data-t="tm"></small></td><td>R$ 1.500</td><td>R$ 290</td></tr>
+            </tbody>
+          </table>
+          <div class="exemplo"><span data-t="ex1"></span><b>R$ 24.820<small data-t="ano1"></small></b></div>
+        </div>
+        <div class="card tab anim" style="--i:1">
+          <div class="cab"><b>Hexproof</b><span class="rot" data-t="por.maq"></span></div>
+          <table>
+            <thead><tr><th data-t="th.plano"></th><th data-t="th.imp"></th><th data-t="th.mes"></th></tr></thead>
+            <tbody>
+              <tr style="--k:2"><td data-t="hx1"></td><td>R$ 1.000 a 4.000</td><td data-t="hx1m"></td></tr>
+              <tr style="--k:3"><td data-t="hx2"></td><td data-t="incl"></td><td data-t="hx2m"></td></tr>
+              <tr style="--k:4"><td data-t="hx3"></td><td data-t="incl"></td><td data-t="hx3m"></td></tr>
+              <tr style="--k:5"><td data-t="hx4"></td><td>-</td><td>R$ 490</td></tr>
+            </tbody>
+          </table>
+          <div class="exemplo" style="margin-top:auto"><span data-t="ex2"></span><b>R$ 60.460<small data-t="ano1"></small></b></div>
+        </div>
+      </div>
+      <p class="nota" style="margin-top:12px" data-t="s6.nota"></p>
+    </section>
 
     <!-- ============ A MARCA: cores e identidade ============ -->
     <section class="slide oculto" id="smarca">
@@ -5986,18 +6019,18 @@ const T = {
     e1r: "Quando", e1: "Terça, 08:41", e2r: "Como", e2: "Anexo de e-mail com macro", e3r: "Onde", e3: "Computador do financeiro", e4r: "Resposta", e4: "Máquina isolada em 12 s, domínio bloqueado",
     "s6.eye": "Quanto custa", "s6.tit": "Preço acessível, montado por módulo.",
     "por.mod": "por módulo", "por.maq": "por máquina", "th.mod": "Módulo", "th.plano": "Plano", "th.imp": "Implantação", "th.mes": "Por mês",
-    ate50: "até 50 pessoas", tx: "Mapa, CCO e 1 motor", "tx.m": "", sy: "Atividades, equipes e horas", "sy.m": "", tm: "robô que faz o trabalho repetitivo · por robô",
-    pmotor8: "", pmotor3: "",
-    hx1: "Segurança<small>Brain, Sentinel e Warden 24h</small>", hx1m: "", hx2: "Completo<small>+ suporte N1/N2 e performance</small>", hx2m: "",
-    hx3: "Servidor<small>Warden: ações por clique</small>", hx3m: "", hx4: "Mínimo mensal<small>empresas pequenas</small>", incl: "incluída",
-    ex1: "", ex2: "", ano1: "1º ano",
-    "s6.nota": "",
-    "s7.eye": "", "s7.tit": "",
-    c1: "", c2: "",
+    ate50: "até 50 pessoas", tx: "Mapa, CCO e 1 motor", "tx.m": "R$ 690 + R$ 19/usuário", sy: "Atividades, equipes e horas", "sy.m": "R$ 490 + R$ 15/usuário", tm: "robô que faz o trabalho repetitivo · por robô",
+    pmotor8: "R$ 3.500/motor", pmotor3: "R$ 1.500/motor",
+    hx1: "Segurança<small>Brain, Sentinel e Warden 24h</small>", hx1m: "R$ 35/computador", hx2: "Completo<small>+ suporte N1/N2 e performance</small>", hx2m: "R$ 89/computador",
+    hx3: "Servidor<small>Warden: ações por clique</small>", hx3m: "R$ 190/servidor", hx4: "Mínimo mensal<small>empresas pequenas</small>", incl: "incluída",
+    ex1: "Prefeitura com BitOps, 2 motores, 20 usuários e 1 robô Cortex", ex2: "Empresa com 50 computadores no Completo e 2 servidores", ano1: "1º ano",
+    "s6.nota": "Valores sugeridos, antes de impostos, todos abaixo do mercado (pesquisa de dezembro de 2026: sistemas de gestão cobram de R$ 50 a R$ 150 por usuário/mês e segurança gerenciada de US$ 10 a US$ 30 por computador/mês). Contrato mínimo de 12 meses.",
+    "s7.eye": "Resultado possível no primeiro ano", "s7.tit": "Quanto a Mirabit pode gerar.",
+    c1: "Clientes · contrato do exemplo (R$ 8.500 + R$ 1.360/mês)", c2: "Clientes · contrato do exemplo (R$ 2.500 + R$ 4.830/mês)",
     quando: "Quando os contratos começam", inicio: "No início do ano", aolongo: "Ao longo do ano",
-    obra: "", custos: "",
-    "s7.nota": "",
-    rano: "", "l.rec": "", "l.imp": "", "l.op": "", "l.div": "", "l.eq": "", "l.luc": "",
+    obra: "Balanço da obra", custos: "Custos",
+    "s7.nota": "Equipe: R$ 15.000 de salários (5 pessoas) + 68% de encargos CLT. Servidores e ferramentas já são pagos pela Enprodes.",
+    rano: "Receita do ano", "l.rec": "Receita", "l.imp": "Impostos sobre a venda (15%)", "l.op": "Operar os clientes (R$ 150/cliente/mês)", "l.div": "Divulgação (R$ 900/mês)", "l.eq": "Equipe atual (R$ 25.200/mês)", "l.luc": "Lucro no 1º ano",
     seg: (m, a) => `Fica para o ano seguinte: <b>${m}</b> por mês, ou <b>${a}</b> por ano.`,
     eqb: n => `Empata no 1º ano com <b>${n} clientes</b> de cada produto.`,
     "d.versao": "Versão", "d.botoes": "Botões", "d.cores": "Cores", "d.anim": "Animação dos cards", "d.abrir": "versões e modelos", "d.fundo": "Fundo das páginas", "f.planta": "Civil", "f.eletrica": "Elétrica", "f.mecanica": "Mecânica", "f.topo": "Topografia", "f.rede": "Rede de luzes", cheia: "Tela cheia",
@@ -6083,18 +6116,18 @@ const T = {
     e1r: "When", e1: "Tuesday, 08:41", e2r: "How", e2: "Email attachment with a macro", e3r: "Where", e3: "Finance department computer", e4r: "Response", e4: "Machine isolated in 12 s, domain blocked",
     "s6.eye": "Pricing", "s6.tit": "Affordable, priced per module.",
     "por.mod": "per module", "por.maq": "per machine", "th.mod": "Module", "th.plano": "Plan", "th.imp": "Setup", "th.mes": "Monthly",
-    ate50: "up to 50 people", tx: "Map, control center and 1 engine", "tx.m": "", sy: "Tasks, teams and hours", "sy.m": "", tm: "robot that does the repetitive work · per robot",
-    pmotor8: "", pmotor3: "",
-    hx1: "Security<small>Brain, Sentinel and Warden 24/7</small>", hx1m: "", hx2: "Complete<small>+ L1/L2 support and performance</small>", hx2m: "",
-    hx3: "Server<small>Warden: one-click actions</small>", hx3m: "", hx4: "Monthly minimum<small>small companies</small>", incl: "included",
-    ex1: "", ex2: "", ano1: "year 1",
-    "s6.nota": "",
-    "s7.eye": "", "s7.tit": "",
-    c1: "", c2: "",
+    ate50: "up to 50 people", tx: "Map, control center and 1 engine", "tx.m": "R$ 690 + R$ 19/user", sy: "Tasks, teams and hours", "sy.m": "R$ 490 + R$ 15/user", tm: "robot that does the repetitive work · per robot",
+    pmotor8: "R$ 3,500/engine", pmotor3: "R$ 1,500/engine",
+    hx1: "Security<small>Brain, Sentinel and Warden 24/7</small>", hx1m: "R$ 35/computer", hx2: "Complete<small>+ L1/L2 support and performance</small>", hx2m: "R$ 89/computer",
+    hx3: "Server<small>Warden: one-click actions</small>", hx3m: "R$ 190/server", hx4: "Monthly minimum<small>small companies</small>", incl: "included",
+    ex1: "City hall with BitOps, 2 engines, 20 users and 1 Cortex robot", ex2: "Company with 50 computers on Complete and 2 servers", ano1: "year 1",
+    "s6.nota": "Suggested prices, before taxes, all below market (December 2026 survey: management systems charge R$ 50 to R$ 150 per user/month and managed security US$ 10 to US$ 30 per computer/month). 12-month minimum contract.",
+    "s7.eye": "Possible first-year result", "s7.tit": "What Mirabit can generate.",
+    c1: "Clients · sample contract (R$ 8,500 + R$ 1,360/month)", c2: "Clients · sample contract (R$ 2,500 + R$ 4,830/month)",
     quando: "When contracts start", inicio: "Start of the year", aolongo: "Through the year",
-    obra: "", custos: "",
-    "s7.nota": "",
-    rano: "", "l.rec": "", "l.imp": "", "l.op": "", "l.div": "", "l.eq": "", "l.luc": "",
+    obra: "Project balance", custos: "Costs",
+    "s7.nota": "Team: R$ 15,000 in salaries (5 people) + 68% labor charges. Servers and tools are already paid by Enprodes.",
+    rano: "Year revenue", "l.rec": "Revenue", "l.imp": "Sales taxes (15%)", "l.op": "Client operations (R$ 150/client/month)", "l.div": "Marketing (R$ 900/month)", "l.eq": "Current team (R$ 25,200/month)", "l.luc": "Year-1 profit",
     seg: (m, a) => `Carried into next year: <b>${m}</b> per month, or <b>${a}</b> per year.`,
     eqb: n => `Breaks even in year 1 with <b>${n} clients</b> of each product.`,
     "d.versao": "Version", "d.botoes": "Buttons", "d.cores": "Colors", "d.anim": "Card animation", "d.abrir": "versions & models", "d.fundo": "Page background", "f.planta": "Civil", "f.eletrica": "Electrical", "f.mecanica": "Mechanical", "f.topo": "Topography", "f.rede": "Light network", cheia: "Full screen",
@@ -6499,7 +6532,7 @@ document.getElementById("btn-versao").onclick = e => { e.stopPropagation(); caix
 addEventListener("click", e => { if (!caixaV.contains(e.target)) caixaV.classList.remove("aberta"); });
 
 /* ---------- simulador de resultado ---------- */
-const CONTRATO = { enx: { imp: 0, mes: 0 }, hex: { imp: 0, mes: 0 } };
+const CONTRATO = { enx: { imp: 8500, mes: 1360 }, hex: { imp: 2500, mes: 4830 } }; // V50: preços abaixo do mercado
 const brl = v => (v < 0 ? "−" : "") + "R$ " + Math.round(Math.abs(v)).toLocaleString(est.lang === "pt" ? "pt-BR" : "en-US");
 const conta = (el, alvo, animar) => {
   const ini = +(el.dataset.v || 0); el.dataset.v = alvo;
@@ -6510,7 +6543,7 @@ const conta = (el, alvo, animar) => {
 };
 function resultado(enx, hex, m) {
   const rec = enx * (CONTRATO.enx.imp + CONTRATO.enx.mes * m) + hex * (CONTRATO.hex.imp + CONTRATO.hex.mes * m);
-  const imp = 0, op = 0, div = 0, eq = 0;
+  const imp = rec * .15, op = 150 * (enx + hex) * m, div = 900 * 12, eq = 25200 * 12;
   return { rec, imp, op, div, eq, luc: rec - imp - op - div - eq };
 }
 function calcula(animar) {
@@ -8599,13 +8632,157 @@ function renderBase() {
 /* =========================================================
    V35 · Preços em 4 modelos (Tabelas, Máquina de receita, Montador de proposta, Planos)
    ========================================================= */
-/* removido */
+(function precos() {
+  const sec = document.querySelector(".precos")?.closest(".slide"); if (!sec) return;
+  const $ = q => sec.querySelector(q);
+  const R$ = v => "R$ " + Math.round(v).toLocaleString("pt-BR");
+  const P = { office: { Essencial: [1500, 490], Profissional: [3000, 890], Completo: [4500, 1390] }, trax: [3500, 690, 19], sync: [1500, 490, 15], team: [1500, 290],
+    hex: { "Segurança": 35, Completo: 89 }, srv: 190, hexImp: n => Math.min(4000, Math.max(1000, 1000 + 30 * n)), minimo: 490 };
+  const box = document.createElement("div"); box.className = "pc-mods";
+  box.innerHTML = `
+    <div class="pc-m pc-receita">
+      <div class="pc-c pc-fontes"><h4>💰 Onde está o dinheiro <small>o que a Mirabit pode cobrar</small></h4><div class="pc-fl">
+        ${[["🛠️", "Implantação", "única", "R$ 1,5 mil a 4,5 mil por módulo · R$ 3,5 mil por motor"], ["🔁", "Assinatura mensal", "recorrente", "R$ 490 a 1.390 por módulo"], ["👤", "Por usuário", "recorrente", "R$ 15 a 19 por usuário/mês"],
+           ["🖥️", "Por computador", "recorrente", "R$ 35 a 89 por PC/mês (Hexproof)"], ['<svg class="cortex cx-ic" viewBox="0 0 64 64"><use href="#cortex"/><path class="cx-traco" d="M19 27 Q23.5 20.5 28 27 M36 27 Q40.5 20.5 45 27 M26 33 Q32 39 38 33"/></svg>', "Cortex · nosso robô", "recorrente", "R$ 290 por robô/mês"], ["🎧", "Suporte N1/N2 e SLA 24h", "recorrente", "incluso no Completo ou à parte"],
+           ["🧩", "Customização", "por projeto", "horas de desenvolvimento sob medida"], ["🤝", "Revenda / marca própria", "recorrente", "parceiros revendem com a marca deles"]].map(([i, n, t, d]) => `<div class="pc-f"><span>${i}</span><div><b>${n}</b><small>${d}</small></div><em class="${t === "única" ? "u" : t === "recorrente" ? "r" : "p"}">${t}</em></div>`).join("")}
+      </div></div>
+      <div class="pc-c pc-sim"><h4>🖨️ A máquina de receita <small>simulação</small></h4>
+        <div class="pc-sim-g"><div class="pc-maq"><svg viewBox="0 0 160 150" id="pc-maq"><rect class="corpo" x="20" y="34" width="120" height="70" rx="10"/><rect class="tampa" x="30" y="20" width="100" height="18" rx="5"/><rect class="visor" x="34" y="46" width="92" height="22" rx="4"/><text class="vt" x="80" y="61" id="pc-maq-t">R$ 0/mês</text><circle class="led" cx="120" cy="84" r="4"/><circle class="led b" cx="106" cy="84" r="4"/><rect class="saida" x="40" y="98" width="80" height="8" rx="3"/><g id="pc-notas"></g></svg></div>
+          <div class="pc-ctl"><label>Novos clientes Enproxy por mês <b id="pc-ne-v">2</b><input type="range" id="pc-ne" min="0" max="10" value="2"></label><label>Novos clientes Hexproof por mês <b id="pc-nh-v">3</b><input type="range" id="pc-nh" min="0" max="10" value="3"></label>
+            <div class="pc-k"><div><b id="pc-mrr">-</b><small>receita por mês no mês 12</small></div><div><b id="pc-arr">-</b><small>por ano (recorrente)</small></div><div><b id="pc-ano">-</b><small>entra no 1º ano</small></div></div></div></div>
+        <svg class="pc-graf" viewBox="0 0 420 92" id="pc-graf"></svg><small class="pc-nota">Ticket médio: Enproxy R$ 1.200/mês + R$ 5,4 mil de implantação · Hexproof R$ 2.400/mês + R$ 2,5 mil · perda de 1% dos clientes ao mês.</small></div>
+    </div>
+    <div class="pc-m pc-montador">
+      <div class="pc-c pc-form"><h4>🧮 Monte a proposta <small>marque o que o cliente precisa</small></h4><div class="pc-pre"><span>Exemplos:</span><button data-pre="pref">Prefeitura</button><button data-pre="emp">Empresa 50 PCs</button><button data-pre="cons">Construtora</button></div>
+        <div class="pc-lin"><b>BitCorp</b><select id="m-of"><option value="">não</option><option>Essencial</option><option>Profissional</option><option>Completo</option></select></div>
+        <div class="pc-lin"><b>BitOps</b><label>motores <input type="number" id="m-tm" min="0" max="10" value="0"></label><label>usuários <input type="number" id="m-tu" min="0" max="500" value="0"></label></div>
+        <div class="pc-lin"><b>BitOps Projetos</b><label>motores <input type="number" id="m-sm" min="0" max="10" value="0"></label><label>usuários <input type="number" id="m-su" min="0" max="500" value="0"></label></div>
+        <div class="pc-lin"><b><svg class="cortex cx-ic" viewBox="0 0 64 64"><use href="#cortex"/><path class="cx-traco" d="M19 27 Q23.5 20.5 28 27 M36 27 Q40.5 20.5 45 27 M26 33 Q32 39 38 33"/></svg> Cortex</b><label>robôs <input type="number" id="m-ag" min="0" max="20" value="0"></label></div>
+        <div class="pc-lin"><b>Hexproof</b><label>computadores <input type="number" id="m-pc" min="0" max="2000" value="0"></label><select id="m-hp"><option>Segurança</option><option>Completo</option></select><label>servidores <input type="number" id="m-sv" min="0" max="50" value="0"></label></div></div>
+      <div class="pc-c pc-recibo"><div class="pc-rec-h"><b>PROPOSTA</b><span>Mirabit · by Enprodes</span></div><div class="pc-itens" id="pc-itens"></div>
+        <div class="pc-tot"><div><small>Implantação</small><b id="pc-ti">-</b></div><div><small>Por mês</small><b id="pc-tm">-</b></div><div class="g"><small>1º ano</small><b id="pc-ta">-</b></div></div></div>
+    </div>
+    <div class="pc-m pc-planos">
+      <div class="pc-pl-top"><div class="ctx-seg" id="pc-prod"><button data-pp="enx" class="on">Enproxy · o sistema</button><button data-pp="hex">Hexproof · a segurança</button></div>
+        <label class="pc-anual"><input type="checkbox" id="pc-anual"> pagamento anual <em>−10%</em></label><label class="pc-pcs" id="pc-pcs-l">computadores <input type="range" id="pc-pcs" min="10" max="300" value="50"><b id="pc-pcs-v">50</b></label></div>
+      <div class="pc-cards" id="pc-cards"></div>
+    </div>`;
+  $(".precos").after(box);
+
+  /* ---------- 1 · máquina de receita ---------- */
+  const TK = { e: [1200, 5400], h: [2400, 2500] };
+  let mrrAlvo = 0, mrrMostra = 0, notas = [];
+  function receita() {
+    const ne = +$("#pc-ne").value, nh = +$("#pc-nh").value; $("#pc-ne-v").textContent = ne; $("#pc-nh-v").textContent = nh;
+    let clientes = 0, mrr = [], ano = 0;
+    for (let m = 1; m <= 12; m++) { clientes = clientes * .99; const novoE = ne, novoH = nh; ano += novoE * TK.e[1] + novoH * TK.h[1];
+      const base = (mrr[m - 2] || 0) * .99 + novoE * TK.e[0] + novoH * TK.h[0]; mrr.push(base); ano += base; }
+    const fim = mrr[11]; mrrAlvo = fim; $("#pc-mrr").textContent = R$(fim); $("#pc-arr").textContent = R$(fim * 12); $("#pc-ano").textContent = R$(ano);
+    const mx = Math.max(...mrr, 1); $("#pc-graf").innerHTML = mrr.map((v, i) => { const h = v / mx * 66, x = 8 + i * 34; return `<rect class="b" x="${x}" y="${76 - h}" width="24" height="${h}" rx="3" style="--d:${i * 40}ms"/><text x="${x + 12}" y="88">${i + 1}</text>${i === 11 || i === 5 ? `<text class="v" x="${x + 12}" y="${72 - h}">${(v / 1000).toFixed(0)} mil</text>` : ""}`; }).join("") + `<text class="eixo" x="412" y="88" text-anchor="end">meses</text>`;
+  }
+  ["#pc-ne", "#pc-nh"].forEach(s => $(s).addEventListener("input", receita));
+  function maquina(dt) { // a máquina "emite" notas na velocidade da receita
+    mrrMostra += (mrrAlvo - mrrMostra) * Math.min(1, dt / 400); $("#pc-maq-t").textContent = R$(mrrMostra) + "/mês";
+    if (Math.random() < Math.min(.25, mrrAlvo / 260000) * dt / 16) notas.push({ x: 50 + Math.random() * 50, y: 104, r: (Math.random() - .5) * 30, v: .9 + Math.random() * .6 });
+    notas.forEach(n => { n.y += n.v * dt / 16; n.r += .3 }); notas = notas.filter(n => n.y < 160);
+    $("#pc-notas").innerHTML = notas.map(n => `<g transform="translate(${n.x} ${n.y}) rotate(${n.r})"><rect class="nota" x="-11" y="-6" width="22" height="12" rx="1.5"/><text class="nt" y="3">R$</text></g>`).join("");
+  }
+
+  /* ---------- 2 · montador de proposta ---------- */
+  const PRE = { pref: { "m-of": "", "m-tm": 2, "m-tu": 20, "m-sm": 0, "m-su": 0, "m-ag": 1, "m-pc": 0, "m-sv": 0 }, emp: { "m-of": "Profissional", "m-tm": 0, "m-tu": 0, "m-sm": 0, "m-su": 0, "m-ag": 0, "m-pc": 50, "m-hp": "Completo", "m-sv": 2 },
+    cons: { "m-of": "Completo", "m-tm": 1, "m-tu": 15, "m-sm": 1, "m-su": 25, "m-ag": 2, "m-pc": 80, "m-hp": "Segurança", "m-sv": 1 } };
+  function montador() {
+    const v = id => $("#" + id).value, n = id => Math.max(0, +$("#" + id).value || 0), it = [];
+    if (v("m-of")) { const [i, m] = P.office[v("m-of")]; it.push([`BitCorp ${v("m-of")}`, "até 50 pessoas", i, m]); }
+    if (n("m-tm")) it.push(["BitOps", `${n("m-tm")} motor(es) · ${n("m-tu")} usuários`, P.trax[0] * n("m-tm"), P.trax[1] * n("m-tm") + P.trax[2] * n("m-tu")]);
+    if (n("m-sm")) it.push(["BitOps Projetos", `${n("m-sm")} motor(es) · ${n("m-su")} usuários`, P.sync[0] * n("m-sm"), P.sync[1] * n("m-sm") + P.sync[2] * n("m-su")]);
+    if (n("m-ag")) it.push(["Cortex · nosso robô", `${n("m-ag")} robô(s) Cortex`, P.team[0] * n("m-ag"), P.team[1] * n("m-ag")]);
+    if (n("m-pc") || n("m-sv")) { const pc = n("m-pc"), m = Math.max(P.minimo, P.hex[v("m-hp")] * pc + P.srv * n("m-sv")); it.push([`Hexproof ${v("m-hp")}`, `${pc} computadores · ${n("m-sv")} servidores`, P.hexImp(pc), m]); }
+    const ti = it.reduce((s, x) => s + x[2], 0), tm = it.reduce((s, x) => s + x[3], 0);
+    $("#pc-itens").innerHTML = it.length ? it.map(([a, b, i, m]) => `<div class="pc-it"><div><b>${a}</b><small>${b}</small></div><span>${R$(i)}</span><span>${R$(m)}/mês</span></div>`).join("") : `<div class="pc-vazio">Marque os módulos ao lado ou escolha um exemplo.</div>`;
+    conta("#pc-ti", ti); conta("#pc-tm", tm); conta("#pc-ta", ti + tm * 12);
+  }
+  const alvos = {}; // cada total conta até o valor novo em 0,6 s e para exatamente nele
+  function conta(sel, v) { const e = $(sel), de = +(e.dataset.v || 0); alvos[sel] = { de, para: v, t0: performance.now() }; if (document.hidden || !sec.classList.contains("atual")) { e.dataset.v = v; e.textContent = R$(v); delete alvos[sel]; } }
+  function contadores() { const agora = performance.now(); for (const sel in alvos) { const a = alvos[sel], e = $(sel), k = Math.min(1, (agora - a.t0) / 600), ease = 1 - Math.pow(1 - k, 3), nv = a.de + (a.para - a.de) * ease;
+    e.dataset.v = nv; e.textContent = R$(nv); if (k >= 1) { e.dataset.v = a.para; e.textContent = R$(a.para); delete alvos[sel]; } } }
+  sec.querySelectorAll(".pc-form input, .pc-form select").forEach(i => i.addEventListener("input", montador));
+  sec.querySelectorAll("[data-pre]").forEach(b => b.onclick = () => { const p = PRE[b.dataset.pre]; for (const k in p) $("#" + k).value = p[k]; sec.querySelectorAll("[data-pre]").forEach(x => x.classList.toggle("on", x === b)); montador(); });
+
+  /* ---------- 3 · planos ---------- */
+  let prod = "enx";
+  const PLANOS = {
+    enx: [["Essencial", 490, 1500, ["Colaboradores e departamento pessoal", "Financeiro: contas a pagar e receber", "Salas e treinamentos"], ""], ["Profissional", 890, 3000, ["Tudo do Essencial", "Atendimento por WhatsApp", "Estoque e patrimônio", "Relatórios e Power BI"], "mais escolhido"],
+      ["Completo", 1390, 4500, ["Tudo do Profissional", "BitOps Projetos: projetos e cronograma", "1 robô Cortex de brinde no 1º mês", "Suporte prioritário"], ""]],
+    hex: [["Segurança", 35, null, ["Sentinel em cada computador", "Brain e Warden 24 horas", "Vacinas do Labhex"], ""], ["Completo", 89, null, ["Tudo do Segurança", "Suporte N1 e N2 incluído", "Performance de cada máquina", "Relatório mensal para a diretoria"], "mais escolhido"],
+      ["Servidor", 190, null, ["Proteção dos servidores", "Warden: ações por clique", "Monitoramento de backup"], "por servidor"]] };
+  function planos() {
+    const an = $("#pc-anual").checked, pcs = +$("#pc-pcs").value, f = an ? .9 : 1; $("#pc-pcs-v").textContent = pcs; $("#pc-pcs-l").style.display = prod === "hex" ? "" : "none";
+    $("#pc-cards").innerHTML = PLANOS[prod].map(([n, preco, imp, it, tag], i) => { const porPc = prod === "hex" && n !== "Servidor", mensal = porPc ? Math.max(P.minimo, preco * pcs) : preco;
+      return `<div class="pc-plano ${tag === "mais escolhido" ? "dest" : ""}">${tag ? `<span class="tag">${tag}</span>` : ""}<b class="nome">${n}</b>
+        <div class="preco"><span>R$</span><b>${Math.round(preco * f).toLocaleString("pt-BR")}</b><small>${prod === "hex" ? (n === "Servidor" ? "/servidor/mês" : "/computador/mês") : "/mês"}</small></div>
+        <small class="sub">${prod === "hex" ? (n === "Servidor" ? "para cada servidor" : `${pcs} computadores = ${R$(mensal * f)}/mês`) : `até 50 pessoas · implantação ${R$(imp)}`}</small>
+        <ul>${it.map(x => `<li>${x}</li>`).join("")}</ul><button class="pc-quero" data-quero="${n}">Quero esse →</button></div>`; }).join("");
+    sec.querySelectorAll("[data-quero]").forEach(b => b.onclick = () => { // leva o plano escolhido para o montador
+      const n = b.dataset.quero; if (prod === "enx") { $("#m-of").value = n; } else if (n === "Servidor") { $("#m-sv").value = Math.max(1, +$("#m-sv").value); } else { $("#m-hp").value = n; $("#m-pc").value = pcs; }
+      est.pmod = "montador"; salva(); aplicaPm(); montador(); });
+  }
+  sec.querySelectorAll("#pc-prod button").forEach(b => b.onclick = () => { prod = b.dataset.pp; sec.querySelectorAll("#pc-prod button").forEach(x => x.classList.toggle("on", x === b)); planos(); });
+  ["#pc-anual", "#pc-pcs"].forEach(s => $(s).addEventListener("input", planos));
+
+  /* ---------- troca de modelo ---------- */
+  const aplicaPm = () => { const m = est.pmod || "receita"; document.documentElement.dataset.pmod = m; document.querySelectorAll('[data-grupo="pmod"] .op').forEach(b => b.classList.toggle("on", b.dataset.v === m)); };
+  document.querySelector('[data-grupo="pmod"]')?.addEventListener("click", () => setTimeout(aplicaPm, 0));
+  receita(); montador(); planos(); aplicaPm();
+  let ult = 0; (function q(t) { requestAnimationFrame(q); const dt = Math.min(60, t - ult); ult = t; if (!sec.classList.contains("atual") || document.hidden) return; if ((est.pmod || "receita") === "receita") maquina(dt); contadores(dt); })(0);
+
+  /* ---------- barra "Fundo desta página": recolher ---------- */
+  const fp = document.getElementById("fundo-pag");
+  if (fp) { fp.insertAdjacentHTML("afterbegin", `<button class="fp-recolhe" id="fp-recolhe" title="Recolher / abrir"><span class="a">▾</span><span class="b">🎨 Fundo e cards</span></button><button class="fp-versoes" id="fp-versoes" title="Versões e modelos (M)"><b>V98</b><span> · versões e modelos</span></button>`);
+    document.getElementById("fp-versoes").onclick = e => { e.stopPropagation(); alternaDock(); };
+    const aplicaFp = () => fp.classList.toggle("recolhido", est.fpRecolhido !== false);
+    document.getElementById("fp-recolhe").onclick = e => { e.stopPropagation(); est.fpRecolhido = !(est.fpRecolhido !== false); if (!est.fpRecolhido && est.dock) alternaDock(false); salva(); aplicaFp(); };
+    est.fpRecolhido = true; aplicaFp();
+    const recolheFp = () => { if (est.fpRecolhido === false) { est.fpRecolhido = true; salva(); aplicaFp(); } };
+    document.getElementById("fp-versoes").addEventListener("click", recolheFp);
+    document.addEventListener("click", e => { if (e.target.isConnected && !e.target.closest("#fundo-pag, #pc-cor")) recolheFp(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") recolheFp(); }); }
+})();
 
 
 /* =========================================================
    V36 · "Quanto rende captar um módulo" (card da esquerda) · página da marca no fim, em 3 modelos
    ========================================================= */
-/* removido */
+(function captacao() {
+  const card = document.querySelector(".pc-fontes"); if (!card) return;
+  const R$ = v => "R$ " + Math.round(v).toLocaleString("pt-BR");
+  const MOD = [
+    ["office", "🏢", "BitCorp", "Profissional · até 50 pessoas", 3000, 890, "Escritórios de engenharia e contabilidade, clínicas e associações", "tira o RH, o financeiro e o WhatsApp das planilhas"],
+    ["trax", "🗺️", "BitOps", "1 motor + 20 usuários", 3500, 1070, "Prefeituras e concessionárias de iluminação e câmeras", "cada poste no mapa, com chamado e manutenção"],
+    ["sync", "📅", "BitOps Projetos", "1 motor + 15 usuários", 1500, 715, "Construtoras e escritórios de projeto", "cronograma e entregas sem surpresa"],
+    ["team", '<svg class="cortex cx-ic" viewBox="0 0 64 64"><use href="#cortex"/><path class="cx-traco" d="M19 27 Q23.5 20.5 28 27 M36 27 Q40.5 20.5 45 27 M26 33 Q32 39 38 33"/></svg>', "Cortex · nosso robô", "2 robôs Cortex", 3000, 580, "Quem já usa o BitCorp ou o BitOps", "robôs que fazem o trabalho repetitivo"],
+    ["hex", "🛡️", "Hexproof", "Completo · 50 computadores", 2500, 4450, "Empresas de 30 a 300 computadores", "segurança 24 h sem montar um time"]];
+  card.innerHTML = `<h4>🎯 Quanto rende captar um módulo <small>escolha o módulo e quantos clientes</small></h4>
+    <div class="cp-mods" id="cp-mods">${MOD.map((m, i) => `<button data-cp="${i}" class="${i === 1 ? "on" : ""}"><span>${m[1]}</span>${m[2]}</button>`).join("")}</div>
+    <div class="cp-alvo" id="cp-alvo"></div>
+    <label class="cp-n">Clientes captados <b id="cp-n-v">10</b><input type="range" id="cp-n" min="1" max="50" value="10"></label>
+    <div class="cp-res"><div class="cp-mes"><small>por mês</small><b id="cp-mes">-</b></div><div class="cp-ano"><small>por ano</small><b id="cp-ano">-</b></div><div class="cp-imp"><small>implantação (entra 1 vez)</small><b id="cp-imp">-</b></div></div>
+    <div class="cp-moedas" id="cp-moedas"></div>
+    <div class="cp-rank"><small>com o mesmo número de clientes, quanto cada módulo rende por ano</small><div id="cp-rank"></div></div>
+    <div class="cp-formas"><small>formas de cobrar:</small>${["implantação", "mensalidade", "por usuário", "por computador", "por robô Cortex", "suporte e SLA", "customização", "revenda"].map(x => `<span>${x}</span>`).join("")}</div>`;
+  let sel = 1;
+  const $ = q => card.querySelector(q);
+  function atualiza() {
+    const n = +$("#cp-n").value, m = MOD[sel]; $("#cp-n-v").textContent = n;
+    $("#cp-alvo").innerHTML = `<b>${m[1]} ${m[2]}</b> · ${m[3]} · <span>${R$(m[5])}/mês por cliente</span><br><em>Para quem vender:</em> ${m[6]} · <i>“${m[7]}”</i>`;
+    $("#cp-mes").textContent = R$(m[5] * n); $("#cp-ano").textContent = R$(m[5] * n * 12); $("#cp-imp").textContent = R$(m[4] * n);
+    $("#cp-moedas").innerHTML = Array.from({ length: n }, (_, i) => `<i style="--d:${i * 18}ms" title="cliente ${i + 1}"></i>`).join("") + `<span>${n} ${n === 1 ? "cliente" : "clientes"}</span>`;
+    const anos = MOD.map(x => x[5] * n * 12 + x[4] * n), mx = Math.max(...anos);
+    $("#cp-rank").innerHTML = MOD.map((x, i) => `<div class="cp-r ${i === sel ? "on" : ""}"><span>${x[1]} ${x[2]}</span><i style="width:${anos[i] / mx * 100}%"></i><b>${R$(anos[i])}</b></div>`).join("");
+  }
+  card.querySelectorAll("[data-cp]").forEach(b => b.onclick = () => { sel = +b.dataset.cp; card.querySelectorAll("[data-cp]").forEach(x => x.classList.toggle("on", x === b)); atualiza(); });
+  $("#cp-n").addEventListener("input", atualiza); atualiza();
+})();
 
 (function marca() {
   const sec = document.getElementById("smarca"); if (!sec) return;
@@ -8640,7 +8817,112 @@ function renderBase() {
    V37 · Resultado em 4 modelos: Cascata, Ponto de equilíbrio, Cenários e Tabela (antes)
    usa o mesmo cálculo (resultado / CONTRATO) e os mesmos contadores da página
    ========================================================= */
-/* removido */
+(function resultadoModelos() {
+  const sec = document.getElementById("sres"); if (!sec) return;
+  const box = document.createElement("div"); box.className = "rs-mods"; sec.querySelector(".res").after(box);
+  const ctl = () => `<div class="rs-ctl"><div class="rs-cnt"><b>Enproxy</b><button data-rs="enx" data-d="-1">−</button><em>${est.enx}</em><button data-rs="enx" data-d="1">+</button></div>
+    <div class="rs-cnt"><b>Hexproof</b><button data-rs="hex" data-d="-1">−</button><em>${est.hex}</em><button data-rs="hex" data-d="1">+</button></div>
+    <div class="ctx-seg"><button data-rsm="12" class="${est.meses === 12 ? "on" : ""}">contratos no início do ano</button><button data-rsm="6" class="${est.meses === 6 ? "on" : ""}">ao longo do ano</button></div></div>`;
+  // mês a mês (para o ponto de equilíbrio)
+  function mesAMes(enx, hex, inicio, N = 24) {
+    const ini = (n, k) => inicio ? 1 : 1 + Math.floor(k * 12 / Math.max(1, n)); // ao longo do ano: começos espalhados
+    const cl = [...Array.from({ length: enx }, (_, k) => ["enx", ini(enx, k)]), ...Array.from({ length: hex }, (_, k) => ["hex", ini(hex, k)])];
+    const L = []; let ar = 0, ac = 0;
+    for (let t = 1; t <= N; t++) { let rec = 0, ativos = 0; cl.forEach(([p, s]) => { if (t === s) rec += CONTRATO[p].imp; if (t >= s) { rec += CONTRATO[p].mes; ativos++; } });
+      const cus = rec * .15 + 150 * ativos + 900 + 25200; ar += rec; ac += cus; L.push({ t, rec, cus, ar, ac, luc: rec - cus }); }
+    return L;
+  }
+  function cascata() {
+    const r = resultado(est.enx, est.hex, est.meses), it = [["Receita", r.rec, "rec"], ["Impostos (15%)", -r.imp, "neg"], ["Operar os clientes", -r.op, "neg"], ["Divulgação", -r.div, "neg"], ["Equipe", -r.eq, "neg"], [r.luc >= 0 ? "Lucro" : "Investimento", r.luc, r.luc >= 0 ? "luc" : "pre"]];
+    const max = Math.max(r.rec, r.imp + r.op + r.div + r.eq), W = 760, H = 230, base = 200, esc = v => v / max * 170;
+    let acum = 0, x = 20, h = `<line class="rs-zero" x1="0" x2="${W}" y1="${base}" y2="${base}"/>`;
+    it.forEach(([n, v, c], i) => { const w = 92;
+      let y0, y1; if (i === 0) { y0 = base - esc(v); y1 = base; acum = v; } else if (i === it.length - 1) { y0 = v >= 0 ? base - esc(v) : base; y1 = v >= 0 ? base : base + esc(-v); }
+      else { const a = acum; acum += v; y0 = base - esc(a); y1 = base - esc(acum); }
+      const top = Math.min(y0, y1), alt = Math.max(3, Math.abs(y1 - y0));
+      h += `<rect class="rs-b ${c}" x="${x}" y="${top}" width="${w}" height="${alt}" rx="5" style="--d:${i * 110}ms"/><text class="rs-v ${c}" x="${x + w / 2}" y="${top - 6}">${brl(v)}</text><text class="rs-n" x="${x + w / 2}" y="${H - 6}">${n}</text>`;
+      if (i < it.length - 1) h += `<line class="rs-liga" x1="${x + w}" x2="${x + w + 36}" y1="${base - esc(acum)}" y2="${base - esc(acum)}"/>`; x += w + 36; });
+    const mensal = est.enx * CONTRATO.enx.mes + est.hex * CONTRATO.hex.mes;
+    return `<div class="card rs-card">${ctl()}<svg class="rs-svg" viewBox="0 0 ${W} ${H + 40}" preserveAspectRatio="xMidYMid meet">${h}</svg>
+      <div class="rs-rodape"><span>Do que entra, <b>${Math.round(r.imp / Math.max(1, r.rec) * 100)}%</b> vai em imposto e <b>${brl(r.eq)}</b> paga a equipe.</span><span>No ano seguinte, sem implantação: <b>${brl(mensal)}/mês</b> recorrentes.</span></div></div>`;
+  }
+  function equilibrio() {
+    const L = mesAMes(est.enx, est.hex, est.meses === 12), N = L.length, W = 760, H = 220, mx = Math.max(...L.map(p => Math.max(p.ar, p.ac))), X = t => 40 + (t - 1) / (N - 1) * (W - 60), Y = v => H - 20 - v / mx * (H - 40);
+    const fim = L[N - 1], sustenta = fim.ar >= fim.ac;
+    // se fecha os 24 meses no azul: 1º mês a partir do qual fica sempre no azul; senão: mês em que os custos passam a receita
+    let cruz = null; if (sustenta) { for (let i = N - 1; i >= 0 && L[i].ar >= L[i].ac; i--) cruz = L[i]; } else { for (let i = N - 1; i >= 0; i--) if (L[i].ar >= L[i].ac) { cruz = L[Math.min(N - 1, i + 1)]; break; } }
+    const mesPos = L.find(p => p.luc >= 0 && p.t > 1 && L.slice(p.t - 1).every(q => q.luc >= 0));
+    let nRec = 1; while (nRec < 50 && nRec * (CONTRATO.enx.mes + CONTRATO.hex.mes) * .85 - 300 * nRec - 900 - 25200 < 0) nRec++;
+    const linha = k => L.map((p, i) => `${i ? "L" : "M"}${X(p.t).toFixed(1)} ${Y(p[k]).toFixed(1)}`).join(" ");
+    let h = [0, .25, .5, .75, 1].map(f => `<line class="rs-grid" x1="40" x2="${W - 20}" y1="${Y(mx * f)}" y2="${Y(mx * f)}"/><text class="rs-eixo" x="34" y="${Y(mx * f) + 3}" text-anchor="end">${Math.round(mx * f / 1000)} mil</text>`).join("");
+    h += L.map(p => `<rect class="rs-mes ${p.luc >= 0 ? "pos" : "neg"}" x="${X(p.t) - 6}" y="${H - 20 - Math.min(40, Math.abs(p.luc) / mx * 400)}" width="12" height="${Math.min(40, Math.abs(p.luc) / mx * 400)}" rx="2"/>`).join("");
+    h += `<path class="rs-lc" d="${linha("ac")}"/><path class="rs-lr" d="${linha("ar")}"/>`;
+    h += L.filter(p => p.t % 3 === 0 || p.t === 1).map(p => `<text class="rs-eixo" x="${X(p.t)}" y="${H - 4}" text-anchor="middle">${p.t}</text>`).join("");
+    if (cruz) { const cx = X(cruz.t), an = cx < 140 ? "start" : cx > W - 140 ? "end" : "middle", dx = an === "start" ? -8 : an === "end" ? 8 : 0;
+      h += `<circle class="rs-cruz ${sustenta ? "" : "ruim"}" cx="${cx}" cy="${Y(cruz.ar)}" r="7"/><text class="rs-cruz-t" x="${cx + dx}" y="${Y(cruz.ar) - 14}" text-anchor="${an}">${sustenta ? `mês ${cruz.t}: a Mirabit se paga` : `mês ${cruz.t}: os custos passam a receita`}</text>`; }
+    let n = 1; while (resultado(n, n, est.meses).luc < 0 && n < 50) n++;
+    return `<div class="card rs-card">${ctl()}<div class="rs-leg"><span class="r">receita acumulada</span><span class="c">custos acumulados</span><span class="m">resultado de cada mês</span></div>
+      <svg class="rs-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">${h}</svg>
+      <div class="rs-rodape"><span>${sustenta ? `Com ${est.enx} + ${est.hex} contratos, <b>o dinheiro que entrou passa o que saiu no mês ${cruz.t}</b> e não volta mais.` : cruz ? `Com ${est.enx} + ${est.hex} contratos, a implantação segura o caixa, mas <b>no mês ${cruz.t} os custos passam a receita</b>.` : `Com ${est.enx} + ${est.hex} contratos, em 24 meses a receita não alcança os custos.`}</span><span>${mesPos ? `A partir do mês ${mesPos.t}, <b>cada mês já fecha no azul</b>.` : `Para as mensalidades pagarem tudo sozinhas: <b>${nRec} clientes de cada</b>.`}</span></div></div>`;
+  }
+  function cenarios() {
+    const C = [["Conservador", est.enx, est.hex, "🌱"], ["Esperado", est.enx + 2, est.hex + 2, "📈"], ["Acelerado", est.enx + 5, est.hex + 5, "🚀"]];
+    return `<div class="card rs-card">${ctl()}<div class="rs-cen">${C.map(([n, e, x, ic], i) => { const r = resultado(e, x, est.meses), mensal = e * CONTRATO.enx.mes + x * CONTRATO.hex.mes, ano2 = mensal * 12 * .85 - 150 * (e + x) * 12 - 900 * 12 - 25200 * 12;
+      const pct = Math.max(4, Math.min(100, r.rec / Math.max(1, r.imp + r.op + r.div + r.eq) * 70));
+      return `<div class="rs-c ${i === 1 ? "dest" : ""}"><div class="rs-c-h"><span>${ic}</span><b>${n}</b><small>${e} Enproxy · ${x} Hexproof</small></div>
+        <div class="rs-termo"><i style="height:${pct}%" class="${r.luc >= 0 ? "pos" : "inv"}"></i><span class="meta"></span></div>
+        <dl><dt>Receita no 1º ano</dt><dd>${brl(r.rec)}</dd><dt>${r.luc >= 0 ? "Lucro no 1º ano" : "Investimento no 1º ano"}</dt><dd class="${r.luc >= 0 ? "pos" : "inv"}">${brl(Math.abs(r.luc))}</dd><dt>Recorrente por mês</dt><dd>${brl(mensal)}</dd><dt>${ano2 >= 0 ? "Lucro no 2º ano" : "Investimento no 2º ano"}</dt><dd class="${ano2 >= 0 ? "pos" : "inv"}">${brl(Math.abs(ano2))}</dd></dl></div>`; }).join("")}</div>
+      <div class="rs-rodape"><span>O conservador usa os números escolhidos acima; o esperado soma 2 contratos de cada e o acelerado, 5 de cada.</span><span>2º ano: só mensalidades, sem implantação.</span></div></div>`;
+  }
+  // V38 · Escada de 3 anos: a cada ano entram os contratos escolhidos; mostra receita, resultado e recorrência
+  function escada() {
+    const inicio = est.meses === 12, A = [];
+    let ativos = { enx: 0, hex: 0 }, acum = 0;
+    for (let a = 0; a < 3; a++) {
+      let rec = 0, cus = 0;
+      const novos = [...Array.from({ length: est.enx }, (_, k) => ["enx", inicio ? 1 : 1 + Math.floor(k * 12 / Math.max(1, est.enx))]), ...Array.from({ length: est.hex }, (_, k) => ["hex", inicio ? 1 : 1 + Math.floor(k * 12 / Math.max(1, est.hex))])];
+      for (let m = 1; m <= 12; m++) {
+        let r = ativos.enx * CONTRATO.enx.mes + ativos.hex * CONTRATO.hex.mes, n = ativos.enx + ativos.hex;
+        novos.forEach(([p, s]) => { if (m === s) r += CONTRATO[p].imp; if (m >= s) { r += CONTRATO[p].mes; n++; } });
+        rec += r; cus += r * .15 + 150 * n + 900 + 25200;
+      }
+      ativos = { enx: ativos.enx + est.enx, hex: ativos.hex + est.hex };
+      const luc = rec - cus; acum += luc;
+      A.push({ rec, luc, acum, cli: ativos.enx + ativos.hex, mrr: ativos.enx * CONTRATO.enx.mes + ativos.hex * CONTRATO.hex.mes });
+    }
+    const W = 760, base = 262, mx = Math.max(1, ...A.map(a => a.rec)), w = 196, gap = 46, x0 = 70;
+    const alt = v => 60 + v / mx * 120;
+    const volta = A.findIndex(a => a.acum >= 0);
+    let h = `<defs><linearGradient id="esGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f97e6"/><stop offset="1" stop-color="#0B1426"/></linearGradient></defs>`;
+    const pts = [];
+    A.forEach((a, i) => {
+      const x = x0 + i * (w + gap), H = alt(a.rec), y = base - H; pts.push([x, y]);
+      h += `<g class="es-deg" style="--d:${i * 220}ms"><rect class="t" x="${x}" y="${y - 6}" width="${w}" height="10" rx="5"/><rect class="c" x="${x}" y="${y}" width="${w}" height="${H}" rx="6"/>
+        <text class="es-ano" x="${x + 14}" y="${y + 24}">ANO ${i + 1}</text><text class="es-cli" x="${x + 14}" y="${base - 14}">${a.cli} clientes ativos</text></g>
+        <text class="es-rec" x="${x + w / 2}" y="${y - 50}" text-anchor="middle">${brl(a.rec)}</text>
+        <text class="es-sub" x="${x + w / 2}" y="${y - 33}" text-anchor="middle">receita do ano · ${brl(a.mrr)}/mês no fim</text>
+        <text class="es-luc ${a.luc >= 0 ? "pos" : "inv"}" x="${x + w / 2}" y="${y - 16}" text-anchor="middle">${a.luc >= 0 ? "lucro de " + brl(a.luc) : "investimento de " + brl(-a.luc)}</text>`;
+      if (i === volta) h += `<g class="es-band"><rect x="${x + w - 138}" y="${y + 10}" width="128" height="22" rx="11"/><text x="${x + w - 74}" y="${y + 25}" text-anchor="middle">✓ investimento volta</text></g>`;
+    });
+    h += `<path class="es-cam" d="M${x0 - 50} ${base} ` + pts.map(([x, y]) => `L${x} ${y - 8} L${x + w} ${y - 8}`).join(" ") + `"/>`;
+    const p = pts.map(([x, y]) => [x + w - 34, y - 36]);
+    h += `<g class="es-robo" style="--x0:${x0 - 60}px;--y0:${base - 30}px;--x1:${p[0][0]}px;--y1:${p[0][1]}px;--x2:${p[1][0]}px;--y2:${p[1][1]}px;--x3:${p[2][0]}px;--y3:${p[2][1]}px"><svg x="0" y="0" width="28" height="28" viewBox="0 0 64 64" style="--x0:${x0 - 60}px;--y0:${base - 30}px;--x1:${p[0][0]}px;--y1:${p[0][1]}px;--x2:${p[1][0]}px;--y2:${p[1][1]}px;--x3:${p[2][0]}px;--y3:${p[2][1]}px"><use href="#cortex"/></svg></g>`;
+    const tot = A.reduce((s, a) => s + a.rec, 0);
+    return `<div class="card rs-card">${ctl()}<svg class="es-svg" viewBox="0 0 ${W} ${base + 6}" preserveAspectRatio="xMidYMid meet">${h}</svg>
+      <div class="es-kpi"><div><small>receita em 3 anos</small><b>${brl(tot)}</b></div><div class="v"><small>recorrência no fim do 3º ano</small><b>${brl(A[2].mrr)}/mês</b></div><div><small>${A[2].acum >= 0 ? "resultado acumulado em 3 anos" : "investimento acumulado em 3 anos"}</small><b>${brl(Math.abs(A[2].acum))}</b></div></div>
+      <div class="rs-rodape"><span>A cada ano entram <b>${est.enx} Enproxy + ${est.hex} Hexproof</b> novos; quem já é cliente continua pagando a mensalidade.</span><span>Mesmos custos da página: impostos, operação, divulgação e equipe.</span></div></div>`;
+  }
+  function render() {
+    const m = est.rmod || "escada"; document.documentElement.dataset.rmod = m; if (m === "tabela") { box.innerHTML = ""; return; }
+    box.innerHTML = m === "escada" ? escada() : m === "cascata" ? cascata() : m === "equilibrio" ? equilibrio() : cenarios();
+    box.querySelectorAll("[data-rs]").forEach(b => b.onclick = () => { const k = b.dataset.rs; est[k] = Math.max(0, Math.min(50, est[k] + +b.dataset.d)); salva(); calcula(true); });
+    box.querySelectorAll("[data-rsm]").forEach(b => b.onclick = () => { est.meses = +b.dataset.rsm; salva(); calcula(true); });
+    document.querySelectorAll('[data-grupo="rmod"] .op').forEach(b => b.classList.toggle("on", b.dataset.v === m));
+  }
+  const velho = calcula; window.calcula = calcula = function (a) { velho(a); render(); };
+  document.querySelector('[data-grupo="rmod"]')?.addEventListener("click", () => setTimeout(render, 0));
+  render();
+})();
 
 
 /* =========================================================
@@ -8718,12 +9000,12 @@ const TR_PARES = [
 ["Poste piscando na entrada da garagem.", "Pole flickering at the garage entrance."], ["Poste piscando à noite", "Pole flickering at night"], ["Prazo das novas implantações", "New deployments on time"], ["Precisa de atenção", "Needs attention"], ["Prefeitura · Méier", "City hall · Méier"], ["Prefeituras e concessionárias de iluminação e câmeras", "City halls and lighting and camera concessionaires"], ["Preço un.", "Unit price"], ["Preço unitário", "Unit price"], ["Processo encerrado e USB bloqueado em 20 s", "Process killed and USB blocked in 20 s"], ["Processo encerrado e notebook limpo em 20 s", "Process killed and laptop cleaned in 20 s"],
 ["Processos, arquivos, anexos de e-mail, pendrives, logins e a performance da máquina.", "Processes, files, email attachments, USB drives, logins and machine performance."], ["Produção de modernização", "Modernization output"], ["Produção de novas implantações", "New deployments output"], ["Profissional · até 50 pessoas", "Professional · up to 50 people"], ["Projetista mecânico", "Mechanical designer"], ["Projeto · visão geral", "Project · overview"], ["Proteção dos servidores", "Server protection"],
 ["Protocolo LUM-409. A equipe de campo está programada para amanhã até as 12h. Te aviso por aqui quando for resolvido. 💡", "Ticket LUM-409. The field team is scheduled for tomorrow by noon. I'll let you know here when it's fixed. 💡"], ["Próxima", "Next"], ["Próximas entregas", "Next deliveries"], ["Página", "Page"], ["QGBT · TÚNEL", "MAIN PANEL · TUNNEL"], ["Quais compras estão sem valor?", "Which purchases have no amount?"], ["Qual área abriu mais pedidos de cotação?", "Which area opened the most quote requests?"], ["Quanto gastamos com EPI por mês?", "How much do we spend on PPE per month?"], ["Quanto gastamos por fornecedor este ano?", "How much did we spend per supplier this year?"],
-["Quanto rende captar um módulo", "What winning a module brings in"], ["Quem está ligado em qual porta, as VLANs e o tráfego entre as máquinas.", "Who is on which port, the VLANs and the traffic between machines."], ["Quem já usa o BitCorp ou o BitOps", "Those already using BitCorp or BitOps"], ["",""], ["",""], ["",""], ["",""], ["Cortex · nosso robô", "Cortex · our robot"], ["robô(s) Cortex", "Cortex robot(s)"], ["1 robô Cortex de brinde no 1º mês", "1 free Cortex robot in the 1st month"], ["2 robôs Cortex", "2 Cortex robots"], ["robôs que fazem o trabalho repetitivo", "robots that do the repetitive work"], ["por robô Cortex", "per Cortex robot"], ["robôs", "robots"], ["",""],
+["Quanto rende captar um módulo", "What winning a module brings in"], ["Quem está ligado em qual porta, as VLANs e o tráfego entre as máquinas.", "Who is on which port, the VLANs and the traffic between machines."], ["Quem já usa o BitCorp ou o BitOps", "Those already using BitCorp or BitOps"], ["R$ 15 a 19 por usuário/mês", "R$ 15 to 19 per user/month"], ["R$ 1,5 mil a 4,5 mil por módulo · R$ 3,5 mil por motor", "R$ 1.5k to 4.5k per module · R$ 3.5k per engine"], ["R$ 35 a 89 por PC/mês (Hexproof)", "R$ 35 to 89 per PC/month (Hexproof)"], ["R$ 290 por robô/mês", "R$ 290 per robot/month"], ["Cortex · nosso robô", "Cortex · our robot"], ["robô(s) Cortex", "Cortex robot(s)"], ["1 robô Cortex de brinde no 1º mês", "1 free Cortex robot in the 1st month"], ["2 robôs Cortex", "2 Cortex robots"], ["robôs que fazem o trabalho repetitivo", "robots that do the repetitive work"], ["por robô Cortex", "per Cortex robot"], ["robôs", "robots"], ["R$ 490 a 1.390 por módulo", "R$ 490 to 1.390 per module"],
 ["REGISTRO DE PONTO", "TIME CLOCK"], ["Recebido! Abri o chamado LUM-418 no BitOps e a equipe vai até o local hoje.", "Got it! I opened ticket LUM-418 in BitOps and the team will go there today."], ["Receita no 1º ano", "Revenue in the 1st year"], ["Recepção", "Reception"], ["Recolher / abrir", "Collapse / expand"], ["Recomendação do agente", "Agent's recommendation"], ["Recorrente por mês", "Recurring per month"],
 ["Registrei a entrega de EPI no cronograma da obra (atividade 3.1 · Mobilização do canteiro). Sem impacto no prazo.", "I logged the PPE delivery in the project schedule (activity 3.1 · Site mobilization). No impact on the deadline."], ["Reincidência", "Recurrence"], ["Relatório de ponto em PDF", "Timesheet report in PDF"], ["Relatório mensal para a diretoria", "Monthly report for the board"], ["Relatórios e Power BI", "Reports and Power BI"], ["Relé fotoelétrico", "Photoelectric relay"], ["Responsável", "Owner"], ["Responsável:", "Owner:"], ["Restaurar dados de exemplo", "Restore sample data"], ["Reunião", "Meeting"], ["Reunião de obra · Rio", "Site meeting · Rio"], ["Revenda / marca própria", "Resale / white label"], ["Revisão", "Revision"], ["Revisão de documentos", "Document review"], ["Risco de modernização", "Modernization risk"],
 ["Romênia", "Romania"], ["Rússia", "Russia"], ["SEÇÃO TIPO · Ø 12,00", "TYPICAL SECTION · Ø 12,00"], ["SINALIZAÇÃO · DESVIO À DIREITA", "SIGNAGE · DETOUR RIGHT"], ["SLA geral do contrato", "Overall contract SLA"], ["SOC · CENTRO DE OPERAÇÕES DE SEGURANÇA · 24 H", "SOC · SECURITY OPERATIONS CENTER · 24/7"], ["SW3 · Escritório", "SW3 · Office"], ["Sala de reunião", "Meeting room"], ["Sala de servidores", "Server room"], ["Sala da equipe · controladoria", "NIT room · controlling"], ["Sala da equipe · projetos", "NIT room · projects"], ["Sala do RH", "HR room"], ["Salário", "Salary"], ["Saída", "Exit"], ["Segurança", "Security"], ["Sem comunicação", "No communication"], ["Semáforo", "Traffic light"],
 ["Sentinel em cada computador", "Sentinel on every computer"], ["Servidor de arquivos", "File server"], ["Serviço", "Service"], ["Solucionados no mês", "Solved this month"], ["Sondagens do terreno", "Soil surveys"], ["Suporte N1 e N2 incluído", "L1 and L2 support included"], ["Suporte de câmera · desenho mecânico", "Camera mount · mechanical drawing"], ["Suporte prioritário", "Priority support"], ["TRANSMISSÃO · RELAÇÃO 20:12", "TRANSMISSION · RATIO 20:12"], ["Tela de chamados no app", "Ticket screen in the app"], ["Tempo médio de atendimento", "Average handling time"], ["Tensão", "Voltage"], ["Terça, 08:41", "Tuesday, 08:41"],
-["",""], ["Todos os setores", "All departments"], ["Total geral · todos os setores", "Grand total · all departments"], ["Triagem e organização da fila", "Queue triage and organization"], ["Troca de lâmpada", "Lamp replacement"], ["Tudo começa com um projeto", "Born from a design"], ["Tudo dentro do previsto.", "Everything as planned."], ["Tudo do Profissional", "Everything in Professional"], ["Tudo do Essencial", "Everything in Essential"],
+["Ticket médio: Enproxy R$ 1.200/mês + R$ 5,4 mil de implantação · Hexproof R$ 2.400/mês + R$ 2,5 mil · perda de 1% dos clientes ao mês.", "Average ticket: Enproxy R$ 1.200/month + R$ 5.4k setup · Hexproof R$ 2.400/month + R$ 2.5k · 1% client churn per month."], ["Todos os setores", "All departments"], ["Total geral · todos os setores", "Grand total · all departments"], ["Triagem e organização da fila", "Queue triage and organization"], ["Troca de lâmpada", "Lamp replacement"], ["Tudo começa com um projeto", "Born from a design"], ["Tudo dentro do previsto.", "Everything as planned."], ["Tudo do Profissional", "Everything in Professional"], ["Tudo do Essencial", "Everything in Essential"],
 ["Tudo que o Sentinel e o Warden reportam: logins, processos, anexos, tráfego e performance.", "Everything Sentinel and Warden report: logins, processes, attachments, traffic and performance."], ["Técnico", "Technician"], ["Técnico de campo", "Field technician"], ["Término", "End"], ["Término previsto", "Planned end"], ["Título", "Title"], ["Túnel Modelo · Projeto Executivo", "Model Tunnel · Detailed Design"], ["Ucrânia", "Ukraine"], ["Usa as interfaces de gerência dos equipamentos (SSH, SNMP e API) · sem trocar o que você já tem.", "Uses the equipment's management interfaces (SSH, SNMP and API) · without replacing what you already have."],
 ["Vacinas do Labhex", "Labhex vaccines"], ["Ver como", "View as"], ["Ver o sistema real (demo) →", "See the real system (demo) →"], ["Versão", "Version"], ["Visão Geral", "Overview"], ["Você", "You"], ["Voltar ao início", "Back to start"], ["Warden: ações por clique", "Warden: one-click actions"], ["abaixo do mínimo pede reposição", "below minimum triggers restock"], ["abrir", "open"], ["abrir ↗", "open ↗"], ["abrir, mandar a campo e tratar", "open, dispatch and resolve"], ["agenda de salas, sem conflito de horário", "room booking, no schedule conflicts"], ["agente leve instalado em cada computador e servidor", "light agent installed on every computer and server"], ["agentes de IA", "AI agents"], ["agentes que fazem o trabalho repetitivo", "agents that do the repetitive work"], ["agora", "now"],
 ["alerta EDR: macro em anexo (WINWORD → powershell)", "EDR alert: macro in attachment (WINWORD → powershell)"], ["ano", "year"], ["ao longo do ano", "throughout the year"], ["assinatura de e-mail", "email signature"], ["assinatura nova criada e distribuída a todos os PCs", "new signature created and sent to all PCs"], ["atacantes do mundo todo", "attackers from all over the world"], ["ataques estudados hoje", "attacks studied today"], ["ataques/min no mundo", "attacks/min worldwide"], ["atrasadas, caminho crítico primeiro", "late, critical path first"], ["até 50 pessoas", "up to 50 people"], ["bloqueados p/ a empresa hoje", "blocked for the company today"], ["brain · motor de decisão", "brain · decision engine"], ["brain · orquestração", "brain · orchestration"], ["braço", "arm"],
@@ -8750,8 +9032,8 @@ const TR_PARES = [
 ["RDI - PRÉ", "RDI - PRE"], ["RDI - PÓS", "RDI - POST"], ["Recebe os agentes Sentinel pela rede interna e comanda o Warden; só o que é crítico vai para um humano.", "Receives the Sentinel agents over the internal network and commands Warden; only critical issues go to a human."], ["Manda tudo ao Brain por canal criptografado; funciona offline e sincroniza quando volta.", "Sends everything to the Brain on an encrypted channel; works offline and syncs when it's back."],
 ["O Labhex estuda a amostra, cria a vacina e manda para todos os computadores.", "Labhex studies the sample, creates the vaccine and sends it to every computer."], ["e-mail ‘boleto vencido’ com anexo .docm", "‘overdue invoice’ email with a .docm attachment"],
 ["🎨 Fundo e cards", "🎨 Background and cards"], ["Parados no bot", "Stuck in the bot"], ["Prefeitura · Méier · Operações", "City hall · Méier · Operations"], ["BitCorp · BitOps · BitOps Projetos · Agentes de IA", "BitCorp · BitOps · BitOps Projetos · Agentes de IA"], ["O ataque chega pela internet", "The attack arrives from the internet"], ["manda a vacina · contido", "sends the vaccine · contained"], ["passo a passo", "step by step"], ["Novo", "New"], ["Em análise", "Under review"], ["BitCorp Essencial", "BitCorp Essential"], ["BitCorp Profissional", "BitCorp Professional"], ["BitCorp Completo", "BitCorp Complete"],
-["· 1 motor + 20 usuários ·", "· 1 engine + 20 users ·"], ["",""], ["Prefeituras e concessionárias de iluminação e câmeras -", "City halls and lighting and camera concessionaires -"], ["10 clientes", "10 clients"], ["1 cliente", "1 client"], ["“cada poste no mapa, com chamado e manutenção”", "“every pole on the map, with tickets and maintenance”"], ["🧮 Monte a proposta", "🧮 Build the proposal"], ["Enproxy · o sistema", "Enproxy · the system"], ["",""], ["",""], ["",""],
-["Colaboradores e departamento pessoal", "Staff and payroll"], ["Financeiro: contas a pagar e receber", "Finance: payables and receivables"], ["Salas e treinamentos", "Rooms and training"], ["BitOps Projetos: projetos e cronograma", "BitOps Projetos: projects and schedule"], ["ANO 1", "YEAR 1"], ["4 clientes ativos", "4 active clients"], ["",""], ["",""], ["",""], ["",""], ["resultado acumulado em 3 anos", "accumulated result in 3 years"], ["investimento acumulado em 3 anos", "accumulated investment in 3 years"], ["✓ investimento volta", "✓ investment paid back"],
+["· 1 motor + 20 usuários ·", "· 1 engine + 20 users ·"], ["R$ 2.200/mês por cliente", "R$ 2.200/month per client"], ["Prefeituras e concessionárias de iluminação e câmeras -", "City halls and lighting and camera concessionaires -"], ["10 clientes", "10 clients"], ["1 cliente", "1 client"], ["“cada poste no mapa, com chamado e manutenção”", "“every pole on the map, with tickets and maintenance”"], ["🧮 Monte a proposta", "🧮 Build the proposal"], ["Enproxy · o sistema", "Enproxy · the system"], ["até 50 pessoas · implantação R$ 2.000", "up to 50 people · setup R$ 2.000"], ["até 50 pessoas · implantação R$ 4.000", "up to 50 people · setup R$ 4.000"], ["até 50 pessoas · implantação R$ 6.000", "up to 50 people · setup R$ 6.000"],
+["Colaboradores e departamento pessoal", "Staff and payroll"], ["Financeiro: contas a pagar e receber", "Finance: payables and receivables"], ["Salas e treinamentos", "Rooms and training"], ["BitOps Projetos: projetos e cronograma", "BitOps Projetos: projects and schedule"], ["ANO 1", "YEAR 1"], ["4 clientes ativos", "4 active clients"], ["receita do ano · R$ 25.696/mês no fim", "year revenue · R$ 25.696/month at the end"], ["investimento de R$ 127.951", "investment of R$ 127.951"], ["lucro de R$ 126.948", "profit of R$ 126.948"], ["R$ 77.088/mês", "R$ 77.088/month"], ["resultado acumulado em 3 anos", "accumulated result in 3 years"], ["investimento acumulado em 3 anos", "accumulated investment in 3 years"], ["✓ investimento volta", "✓ investment paid back"],
 ["Engenheira de soluções", "Solutions engineer"], ["Restaurar dados de exemplo", "Restore sample data"], ["Office Online · Agentes de IA", "Office Online · Agentes de IA"], ["Recolher / abrir", "Collapse / expand"], ["cliente 1", "client 1"], ["Página 1", "Page 1"], ["Entrada 2 · Mirabit", "Entrance 2 · Robot"], ["· Um morador manda WhatsApp:", "· A resident sends a WhatsApp:"], [". O BitCorp registra a conversa.", ". BitCorp logs the conversation."], ["Investimento", "Investment"], ["Lucro", "Profit"], ["Receita", "Revenue"], ["Impostos (15%)", "Taxes (15%)"], ["Equipe", "Team"],
 ["mês 3: os custos passam a receita", "month 3: costs overtake revenue"], ["mês 1: a Mirabit se paga", "month 1: Mirabit pays for itself"], ["Com 2 + 2 contratos, a implantação segura o caixa, mas", "With 2 + 2 contracts, setup fees carry the cash, but"], ["no mês 3 os custos passam a receita", "in month 3 costs overtake revenue"], ["Com 2 + 2 contratos,", "With 2 + 2 contracts,"], ["o dinheiro que entrou passa o que saiu no mês 1", "money in passes money out in month 1"], ["e não volta mais.", "and never goes back."], ["A partir do mês 2,", "From month 2,"], ["Para as mensalidades pagarem tudo sozinhas:", "For monthly fees to pay for everything alone:"], ["4 clientes de cada", "4 clients of each"], ["receita acumulada", "accumulated revenue"], ["custos acumulados", "accumulated costs"], ["Operar os clientes", "Serving clients"],
 ["Conservador", "Conservative"], ["Esperado", "Expected"], ["Acelerado", "Accelerated"], ["Card de trás (quadro)", "Back card (frame)"], ["Estúdio", "Studio"], ["Vidro", "Glass"], ["Tela de reunião", "Meeting-room screen"], ["Planta (antes)", "Blueprint (before)"], ["Resultado · modelo", "Result · model"], ["Cascata", "Waterfall"], ["Ponto de equilíbrio", "Break-even"], ["Cenários", "Scenarios"], ["Tabela (antes)", "Table (before)"], ["Marca · modelo", "Brand · model"], ["Manual da marca", "Brand manual"], ["Aplicações", "Applications"], ["Ficha (antes)", "Sheet (before)"], ["Preços · modelo", "Pricing · model"], ["Máquina de receita", "Revenue machine"], ["Montador de proposta", "Proposal builder"], ["Planos", "Plans"], ["Tabelas (antes)", "Tables (before)"], ["Sala de guerra", "War room"], ["Linha do tempo", "Timeline"], ["Console do SOC", "SOC console"], ["Ticket do incidente", "Incident ticket"], ["Raias (antes)", "Lanes (before)"], ["Hexproof · layout", "Hexproof · layout"],
@@ -9901,11 +10183,11 @@ window.miniTela = k => {
     pt: { cenas: [["", "Como tudo começou"], ["Do suporte, nasceu um setor", "Nasce o NIT: Núcleo de Inovação e Tecnologia."], ["Atendendo a casa, chegou um cliente", "O cliente adotou nosso sistema como solução de gestão."], ["Hoje", "O NIT vira Mirabit, o braço tecnológico da Enprodes."]],
       eng: "Atendimento ao cliente interno", sats: ["Dados e sistemas", "Suporte", "Segurança da informação", "Endomarketing"], faz: ["Analisa dados e desenvolve sistemas.", "Help desk, computadores e redes.", "Protege a informação e os acessos.", "Comunicação interna. Antes, também o marketing."],
       cli: { nome: "Cliente", sub: "o primeiro de fora da Enprodes", tit: "Solução de gestão", fio: "nosso sistema", itens: ["Projetos", "Obras e campo", "Equipe", "Relatórios"], ok: "No sistema" },
-      emp: "Outras empresas", passos: ["Como começou", "NIT", "1º cliente", "Mirabit"], tela: { plan: "Planilha", sis: "Sistema", cel: ["Projeto", "Etapa", "Horas", "Túnel A", "Campo", "128", "Túnel B", "Luz", "96", "Obra C", "Entrega", "54"], proj: "projetos", prazo: "no prazo", cham: "Chamados", c1: "", c2: "", c3: "Senha bloqueada", feito: "Resolvido", anda: "Em andamento", aberto: "Aberto", prot: "Proteção", tent: "Acesso desconhecido", bloq: "Bloqueado", bk: "Backup diário", ok: "Feito", av: "Antivírus", pub: "Comunicado interno", entregue: "Boas-vindas ao time", m1: "Mural", m2: "E-mail interno" }, prox: "Continuar →", fim: "Conhecer a Mirabit →" },
+      emp: "Outras empresas", passos: ["Como começou", "NIT", "1º cliente", "Mirabit"], tela: { plan: "Planilha", sis: "Sistema", cel: ["Projeto", "Etapa", "Horas", "Túnel A", "Campo", "128", "Túnel B", "Luz", "96", "Obra C", "Entrega", "54"], proj: "projetos", prazo: "no prazo", cham: "Chamados", c1: "Impressora sem rede", c2: "Notebook novo", c3: "Senha bloqueada", feito: "Resolvido", anda: "Em andamento", aberto: "Aberto", prot: "Proteção", tent: "Acesso desconhecido", bloq: "Bloqueado", bk: "Backup diário", ok: "Feito", av: "Antivírus", pub: "Comunicado interno", entregue: "Boas-vindas ao time", m1: "Mural", m2: "E-mail interno" }, prox: "Continuar →", fim: "Conhecer a Mirabit →" },
     en: { cenas: [["", "How it all began"], ["From support, a department was born", "NIT is born: Innovation and Technology Hub."], ["Serving the house, a client arrived", "The client adopted our system as its management solution."], ["Today", "NIT becomes Mirabit, the technology arm of Enprodes."]],
       eng: "Internal customer support", sats: ["Data and systems", "Support", "Information security", "Internal comms"], faz: ["Analyzes data and builds systems.", "Help desk, computers and networks.", "Protects information and access.", "Internal communication. Formerly marketing too."],
       cli: { nome: "Client", sub: "the first one outside Enprodes", tit: "Management solution", fio: "our system", itens: ["Projects", "Sites and field", "Team", "Reports"], ok: "In the system" },
-      emp: "Other companies", passos: ["How it began", "NIT", "1st client", "Mirabit"], tela: { plan: "Spreadsheet", sis: "System", cel: ["Project", "Stage", "Hours", "Tunnel A", "Field", "128", "Tunnel B", "Lights", "96", "Site C", "Delivery", "54"], proj: "projects", prazo: "on time", cham: "Tickets", c1: "", c2: "", c3: "Locked password", feito: "Solved", anda: "In progress", aberto: "Open", prot: "Protection", tent: "Unknown access", bloq: "Blocked", bk: "Daily backup", ok: "Done", av: "Antivirus", pub: "Internal notice", entregue: "Welcome to the team", m1: "Board", m2: "Internal email" }, prox: "Continue →", fim: "Meet Mirabit →" } };
+      emp: "Other companies", passos: ["How it began", "NIT", "1st client", "Mirabit"], tela: { plan: "Spreadsheet", sis: "System", cel: ["Project", "Stage", "Hours", "Tunnel A", "Field", "128", "Tunnel B", "Lights", "96", "Site C", "Delivery", "54"], proj: "projects", prazo: "on time", cham: "Tickets", c1: "Printer offline", c2: "New laptop", c3: "Locked password", feito: "Solved", anda: "In progress", aberto: "Open", prot: "Protection", tent: "Unknown access", bloq: "Blocked", bk: "Daily backup", ok: "Done", av: "Antivirus", pub: "Internal notice", entregue: "Welcome to the team", m1: "Board", m2: "Internal email" }, prox: "Continue →", fim: "Meet Mirabit →" } };
   const TEMPO = [6500, 10000, 8000, 0], FIM = TEMPO.length - 1; // V98: 4 cenas
   const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>', PAUSA = '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7z M13 5h4v14h-4z"/></svg>';
   let p = -1, toca = true, relogio = 0, inicio = 0, resta = 0;
