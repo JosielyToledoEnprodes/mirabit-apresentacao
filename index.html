@@ -10226,7 +10226,7 @@ window.miniTela = k => {
   function anda(d) { const n = p + d; if (n > FIM) return agenda(4); if (n >= 0) mostra(n); }
   window.historia = {
     ativa: () => p >= 0,
-    abre() { h.hidden = false; capa.classList.add("com-hist"); toca = true; h.dataset.p = -1; sats.forEach(s => s.className = "hs-sat card-nit fora"); void h.offsetWidth; mostra(0); },
+    abre() { return; /* historia-desligada */ h.hidden = false; capa.classList.add("com-hist"); toca = true; h.dataset.p = -1; sats.forEach(s => s.className = "hs-sat card-nit fora"); void h.offsetWidth; mostra(0); },
     fecha() { clearTimeout(relogio); p = -1; h.hidden = true; h.dataset.p = -1; capa.classList.remove("com-hist"); },
     passo: anda
   };
@@ -12510,5 +12510,6 @@ function troca(){document.querySelectorAll("#sbc .g7-g").forEach(e=>{if(/^(Opera
  document.querySelectorAll("#sbc #bc-mods .bx-m").forEach(e=>{if(/^\s*(Compras|Purchasing)/.test(e.textContent))poe(e,S)})}
 troca();setInterval(troca,700);
 })();</script>
+<style id="historia-desligada-css">.hs-toca,#capa [class^="hs-"],#capa [class*=" hs-"]{display:none!important}</style>
 </body>
 </html>
